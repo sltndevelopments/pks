@@ -7,9 +7,9 @@ const result = form.querySelector(".form-result");
 const requests = {
   project: { title: "Обсудить проект", team: "менеджеру по проектам" },
   equipment: { title: "Подобрать кофемашину", team: "специалисту по оборудованию" },
-  coffee: { title: "Обсудить партию кофе", team: "менеджеру направления СТМ" },
+  coffee: { title: "Кофе под вашей маркой", team: "менеджеру направления СТМ" },
   pilot: { title: "Обсудить пилот для сети", team: "менеджеру сетевых проектов" },
-  service: { title: "Подать заявку в сервис", team: "диспетчеру сервиса" },
+  service: { title: "Вызвать инженера", team: "диспетчеру сервиса" },
 };
 
 let request;
