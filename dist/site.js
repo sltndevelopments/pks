@@ -10,6 +10,7 @@ const requests = {
   coffee: { title: "Кофе под вашей маркой", team: "менеджеру направления СТМ" },
   pilot: { title: "Обсудить пилот для сети", team: "менеджеру сетевых проектов" },
   service: { title: "Вызвать инженера", team: "диспетчеру сервиса" },
+  maintenance: { title: "Обсудить обслуживание парка", team: "менеджеру по сервисным договорам" },
 };
 
 let request;
@@ -26,8 +27,10 @@ if (typeof dialog.showModal === "function") {
   for (const link of document.querySelectorAll("[data-request]")) {
     link.addEventListener("click", (event) => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      const selectedRequest = requests[link.dataset.request];
+      if (!selectedRequest) return;
       event.preventDefault();
-      request = requests[link.dataset.request];
+      request = selectedRequest;
       form.reset();
       result.textContent = "";
       const service = link.dataset.request === "service";
