@@ -74,6 +74,7 @@
 }
 
 .azs-coffee .section-heading p,
+.azs-formats .section-heading p,
 .azs-pilot .section-heading p { max-width: 25rem; }
 
 .azs-coffee-options .card { border-top: 3px solid var(--mauve); }
@@ -94,6 +95,22 @@
 }
 
 .azs-catalog-note strong { color: var(--ink); }
+
+.azs-network-standard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  align-items: start;
+  gap: .65rem clamp(1rem, 3vw, 2rem);
+  margin-top: clamp(1.4rem, 3vw, 2.5rem);
+  padding: clamp(1rem, 3vw, 2rem);
+  border-left: 3px solid var(--mauve);
+  background: #f1e4dc;
+}
+
+.azs-network-standard h3 { font-size: clamp(1.4rem, 2vw, 1.85rem); text-wrap: initial; }
+.azs-network-standard p { color: var(--muted); }
+.azs-formats { border-top: 1px solid var(--line); }
+.azs-formats .card p { margin-bottom: 0; }
 
 .azs-case-grid {
   display: grid;
@@ -221,7 +238,30 @@
 .azs-pilot-steps h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); text-wrap: initial; }
 .azs-pilot-steps p { margin-top: .55rem; color: var(--muted); }
 
-#coffee-zone, #food, #tatneft, #pilot { scroll-margin-top: 1rem; }
+.azs-pilot-measures {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: 1rem clamp(1.5rem, 5vw, 4rem);
+  margin-top: clamp(1.6rem, 4vw, 3rem);
+  padding-top: clamp(1.3rem, 3vw, 2.5rem);
+  border-top: 1px solid var(--line);
+}
+
+.azs-pilot-measures h3 { font-size: clamp(1.55rem, 2.5vw, 2.2rem); }
+.azs-pilot-measures p { max-width: 34rem; margin-top: .7rem; color: var(--muted); }
+.azs-pilot-measures dl { margin: 0; }
+.azs-pilot-measures dl div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: .3rem .9rem;
+  padding-block: .7rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.azs-pilot-measures dt { font-weight: 700; }
+.azs-pilot-measures dd { margin: 0; color: var(--muted); }
+
+#coffee-zone, #formats, #food, #tatneft, #pilot { scroll-margin-top: 1rem; }
 
 @media (max-width: 880px) {
   .azs-hero-grid { gap: 1.35rem; }
@@ -231,7 +271,8 @@
 
 @media (max-width: 640px) {
   .azs-navigation { gap: .35rem; }
-  .azs-hero-grid, .azs-case-grid, .azs-pilot-steps { grid-template-columns: 1fr; }
+  .azs-hero-grid, .azs-case-grid, .azs-network-standard, .azs-pilot-steps,
+  .azs-pilot-measures, .azs-pilot-measures dl div { grid-template-columns: 1fr; }
   .azs-hero h1 { font-size: clamp(2.35rem, 10vw, 3.5rem); }
   .azs-hero-content p { margin-top: .9rem; }
   .azs-actions { margin-top: 1rem; }
