@@ -10,6 +10,8 @@
 
 - Репозиторий для синхронизации — `/var/www/pks/git/repository.git`.
 - Текущая версия — `/var/www/pks/site/current`.
+- Публичный сайт — [pks.tatar](https://pks.tatar/). Nginx использует `deploy/pks-tatar.conf` и перенаправляет HTTP на HTTPS.
+- Сертификат Let's Encrypt продлевает `certbot.timer` через каталог `/var/www/pks/acme`.
 - Локальный предпросмотр на сервере — `http://127.0.0.1:8187/`.
 - Состояние обновлений — `systemctl list-timers pks-publish.timer` и `journalctl -u pks-publish.service`.
 
