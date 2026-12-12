@@ -62,7 +62,7 @@
         "@type": "Service",
         "@id": "https://pks.tatar/#service",
         "url": "https://pks.tatar/#service",
-        "name": "Ремонт и обслуживание профессионального кофейного оборудования",
+        "name": "Установка, ремонт и обслуживание профессиональных кофемашин",
         "provider": {"@id": "https://pks.tatar/#company"},
         "areaServed": {"@type": "Country", "name": "Россия"}
       },
@@ -92,7 +92,7 @@
         <a href="#business">Для бизнеса</a>
         <a href="#case">Проекты</a>
       </nav>
-      <a class="button header-button" href="#service" data-request="service">Вызвать инженера</a>
+      <a class="button header-button" href="#contact">Связаться с ПКС</a>
     </header>
 
   </div>
@@ -108,13 +108,20 @@
           <div class="hero-content">
             <p class="hero-audience">Для АЗС и общепита</p>
             <h1 id="headline">Кофемашины, сервис<br> <em>и кофе под СТМ</em></h1>
-            <p class="hero-copy">Подбираем, устанавливаем и обслуживаем. Машину можно купить, арендовать или получить в пользование при регулярной закупке кофе.</p>
-            <p class="hero-copy"><strong>Изготавливаем кофе под вашей маркой.</strong> Можно заказать отдельно.</p>
-            <div class="hero-actions">
-              <a class="button button-accent" href="#equipment" data-request="equipment">Подобрать кофемашину</a>
-              <a class="button button-outline" href="#service" data-request="service">Вызвать инженера</a>
-              <a class="button button-outline" href="#coffee" data-request="coffee">Заказать кофе под СТМ</a>
-            </div>
+            <nav class="hero-offers" aria-label="Направления ПКС">
+              <a class="hero-offer" href="#equipment" data-request="equipment">
+                <strong>Кофемашины</strong>
+                <span>Покупка, аренда или предоставление при регулярной закупке кофе.</span>
+              </a>
+              <a class="hero-offer" href="#service" data-request="service">
+                <strong>Сервис</strong>
+                <span>Установка и ремонт профессиональных кофемашин.</span>
+              </a>
+              <a class="hero-offer" href="#coffee" data-request="coffee">
+                <strong>Кофе под СТМ</strong>
+                <span>Изготавливаем кофе под вашей маркой.</span>
+              </a>
+            </nav>
           </div>
         </div>
       </section>
@@ -135,16 +142,16 @@
         <article class="card" id="equipment">
           <img class="card-photo" src="./assets/coffee-automate-equipment.webp" width="820" height="547" alt="Автоматическая кофемашина с экраном выбора напитков и зоной выдачи" loading="lazy">
           <div class="card-content">
-            <h3>Подбор и установка кофемашин</h3>
-            <p>Подбираем автомат с сенсорным экраном под меню и поток гостей. Согласуем условия покупки, аренды или закупки кофе, затем устанавливаем и настраиваем машину на точке.</p>
+            <h3>Подбор кофемашин</h3>
+            <p>Подбираем автомат с сенсорным экраном под меню и поток гостей. Кофемашину можно купить, взять в аренду или получить в пользование при регулярной закупке кофе.</p>
             <a class="text-link" href="#contact" data-request="equipment">Подобрать кофемашину</a>
           </div>
         </article>
         <article class="card" id="service">
           <img class="card-photo" src="./assets/service.webp" width="758" height="502" alt="Инженер проверяет внутренние узлы кофемашины" loading="lazy">
           <div class="card-content">
-            <h3>Ремонт и обслуживание</h3>
-            <p>Ремонтируем уже установленные кофемашины и согласуем график планового обслуживания для одной точки или всего парка сети.</p>
+            <h3>Установка и ремонт</h3>
+            <p>Устанавливаем и настраиваем новые машины, ремонтируем и обслуживаем действующие. Для сети согласуем график обслуживания парка.</p>
             <a class="text-link" href="#contact" data-request="service">Вызвать инженера</a>
           </div>
         </article>
@@ -272,7 +279,7 @@
       <div class="service-fields" hidden>
         <label>Город<input required maxlength="120" placeholder="Например, Казань"></label>
         <label>Телефон<input required type="tel" inputmode="tel" maxlength="32" placeholder="+7 900 000-00-00"></label>
-        <label>Что случилось с машиной?<textarea required maxlength="1000" minlength="2" rows="3"></textarea></label>
+        <label>Какая работа нужна?<textarea required maxlength="1000" minlength="2" rows="3" placeholder="Например, установить машину или устранить неисправность"></textarea></label>
       </div>
       <button class="button button-dark demo-submit" type="submit">Проверить заявку</button>
       <p class="form-result" role="status"></p>
