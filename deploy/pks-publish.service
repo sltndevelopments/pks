@@ -1,0 +1,18 @@
+[Unit]
+Description=Publish the PKS site from GitHub main
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=pks-site
+Group=pks-site
+Environment=HOME=/var/www/pks/git
+Environment=GIT_TERMINAL_PROMPT=0
+ExecStart=/var/www/pks/bin/publish.sh
+TimeoutStartSec=90s
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/www/pks/git /var/www/pks/site

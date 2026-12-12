@@ -1,0 +1,11 @@
+[Unit]
+Description=Check GitHub for PKS site updates
+
+[Timer]
+OnActiveSec=5s
+OnCalendar=*-*-* *:00/2:00
+AccuracySec=1s
+Persistent=yes
+
+[Install]
+WantedBy=timers.target
