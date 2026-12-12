@@ -92,9 +92,12 @@ h2 { font-size: clamp(2.05rem, 4.5vw, 3.75rem); letter-spacing: -.047em; }
 .hero-content { max-width: 660px; }
 .eyebrow { display: flex; align-items: center; gap: .62rem; font-size: .78rem; letter-spacing: .115em; font-weight: 650; text-transform: uppercase; }
 .case-tag span { display: inline-block; width: 23px; height: 1px; background: currentColor; }
+.hero-audience { margin-bottom: .65rem; color: var(--rose); font-weight: 650; }
 .hero h1 { font-size: clamp(2.55rem, 5.2vw, 4.7rem); letter-spacing: -.06em; line-height: 1.04; text-wrap: initial; }
 .hero h1 em { color: var(--apricot); font-style: normal; }
 .hero-copy { margin-top: 1.45rem; color: #f2ded5; font-size: clamp(1rem, 1.38vw, 1.16rem); max-width: 450px; }
+.hero-copy + .hero-copy { margin-top: .65rem; }
+.hero-copy strong { color: var(--paper); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.65rem; }
 .location-strip { border-top: 1px solid #e8c7b543; background: #4b3044; }
 .location-inner { display: flex; flex-wrap: wrap; gap: 1rem clamp(1.7rem, 6vw, 5rem); padding-block: 1.05rem; }
@@ -192,10 +195,12 @@ h2 { font-size: clamp(2.05rem, 4.5vw, 3.75rem); letter-spacing: -.047em; }
   .hero-visual img { object-position: 50% 61%; }
   .hero::after { bottom: auto; height: clamp(191px, 64vw, 348px); background: linear-gradient(180deg, transparent 42%, #39233421 65%, var(--plum) 100%); }
   .hero-layout { padding-top: clamp(164px, 55vw, 306px); padding-bottom: 34px; }
+  .hero-audience { margin-bottom: .4rem; }
   .hero h1 { font-size: clamp(1.8rem, 8.3vw, 3.5rem); }
   .hero-copy { margin-top: .9rem; line-height: 1.48; }
-  .hero-actions { margin-top: 1.25rem; gap: .55rem; }
+  .hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: .85rem; gap: .5rem; }
   .hero-actions .button { padding-inline: .8rem; }
+  .hero-actions .button:first-child { grid-column: 1 / -1; }
   .location-inner { gap: .65rem 1rem; padding-block: .8rem; }
   .location-inner p { gap: .42rem; font-size: .8rem; }
   .section-heading { display: block; }
