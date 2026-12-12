@@ -96,6 +96,42 @@
 
 .azs-catalog-note strong { color: var(--ink); }
 
+.azs-comparison { margin-top: clamp(1.8rem, 4vw, 3rem); }
+.azs-comparison h3, .azs-report h3 { font-size: clamp(1.55rem, 2.7vw, 2.3rem); text-wrap: initial; }
+.azs-comparison > p { max-width: 45rem; margin-top: .6rem; color: var(--muted); }
+.azs-scroll-hint { display: none; }
+
+.azs-comparison-scroll {
+  overflow-x: auto;
+  margin-top: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #fffaf4;
+}
+
+.azs-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  line-height: 1.4;
+}
+
+.azs-table th, .azs-table td {
+  padding: .75rem clamp(.65rem, 1.5vw, 1.05rem);
+  vertical-align: top;
+}
+
+.azs-table thead th { background: var(--plum); color: var(--paper); }
+.azs-table tbody th { font-weight: 650; }
+.azs-table tbody tr + tr > * { border-top: 1px solid var(--line); }
+.azs-comparison-table { min-width: 38rem; table-layout: fixed; font-size: .93rem; }
+.azs-comparison-table tr > :first-child { width: 21%; }
+.azs-comparison-table tbody th { background: #f1e4dc; }
+.azs-comparison-table td + td { border-left: 1px solid var(--line); }
+.azs-comparison-table td { color: var(--muted); }
+.azs-comparison-action { margin-top: .45rem; }
+
 .azs-network-standard {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
@@ -261,7 +297,39 @@
 .azs-pilot-measures dt { font-weight: 700; }
 .azs-pilot-measures dd { margin: 0; color: var(--muted); }
 
-#coffee-zone, #formats, #food, #tatneft, #pilot { scroll-margin-top: 1rem; }
+.azs-report {
+  margin-top: clamp(1.6rem, 4vw, 3rem);
+  padding: clamp(.95rem, 3vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--mauve);
+  border-radius: 5px;
+  background: #fffaf4;
+}
+
+.azs-report-heading p { margin-top: .6rem; color: var(--muted); }
+.azs-report-body {
+  display: grid;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+  gap: 1.25rem clamp(1.3rem, 4vw, 3rem);
+  margin-top: 1.3rem;
+}
+
+.azs-report-setup { display: grid; align-content: start; gap: .7rem; margin: 0; }
+.azs-report-setup dt { font-weight: 700; }
+.azs-report-setup dd { margin: .15rem 0 0; color: var(--muted); }
+.azs-report-table { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font-size: .9rem; }
+.azs-report-table tbody td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.azs-report-table tbody td:last-child { color: var(--plum); font-weight: 700; background: #f1e4dc; }
+.azs-report-note { margin-top: .6rem; color: var(--muted); font-size: .86rem; }
+.azs-report-decision { margin-top: 1.2rem; padding: .8rem 1rem; border-left: 3px solid var(--mauve); background: #f1e4dc; }
+
+#coffee-zone, #equipment-options, #formats, #food, #tatneft, #pilot, #pilot-report { scroll-margin-top: 1rem; }
+
+@media (max-width: 665px) {
+  .azs-scroll-hint { display: block; font-size: .875rem; }
+  .azs-comparison-scroll { margin-top: .55rem; }
+  .azs-comparison-table tr > :first-child { position: sticky; left: 0; border-right: 1px solid var(--line); }
+}
 
 @media (max-width: 880px) {
   .azs-hero-grid { gap: 1.35rem; }
@@ -272,9 +340,10 @@
 @media (max-width: 640px) {
   .azs-navigation { gap: .35rem; }
   .azs-hero-grid, .azs-case-grid, .azs-network-standard, .azs-pilot-steps,
-  .azs-pilot-measures, .azs-pilot-measures dl div { grid-template-columns: 1fr; }
+  .azs-pilot-measures, .azs-pilot-measures dl div, .azs-report-body { grid-template-columns: 1fr; }
   .azs-hero h1 { font-size: clamp(2.35rem, 10vw, 3.5rem); }
   .azs-hero-content p { margin-top: .9rem; }
   .azs-actions { margin-top: 1rem; }
   .azs-hero-photo img { aspect-ratio: 1.64; }
+  .azs-report-table th, .azs-report-table td { padding: .55rem .4rem; }
 }
