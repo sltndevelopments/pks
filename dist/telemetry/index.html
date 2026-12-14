@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Телеметрия кофемашин для АЗС и HoReCa | ПКС</title>
-  <meta name="description" content="Возможности телеметрии для Dr.Coffee F2 Plus и M12 Plus. Контроль ошибок, сверка выдачи напитков с кассой и проверка подключения на одной точке.">
+  <meta name="description" content="Как следить за Dr.Coffee PROXIMA F2 Plus и M12 Plus. Счётчики порций, удалённый кабинет, уведомления, отчёты и сверка выдачи с кассой.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#190f15">
   <link rel="canonical" href="https://pks.tatar/telemetry/">
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="/style.css?v=content2">
   <link rel="stylesheet" href="/details.css?v=content2">
   <script src="/site.js?v=models1" defer></script>
-  <link rel="stylesheet" href="/telemetry/telemetry.css">
+  <link rel="stylesheet" href="/telemetry/telemetry.css?v=monitoring1">
   <script src="/telemetry/shift.js" defer></script>
 </head>
 <body>
@@ -40,10 +40,10 @@
       <div class="layout detail-hero-layout">
         <div>
           <h1 id="page-title">Телеметрия <em>кофемашин</em></h1>
-          <p>Управляющий видит, сколько напитков приготовил каждый автомат и на какой точке возникла ошибка. Начните с одной машины, чтобы проверить, какие данные она передаёт.</p>
+          <p>Смотрите счётчик порций на экране Dr.Coffee F2 Plus и M12 Plus. Если машина совместима с удалённым мониторингом, управляющий сможет проверить выдачу и ошибки по каждой точке из личного кабинета.</p>
           <div class="detail-actions">
-            <a class="button button-accent" href="#models">Совместимость моделей</a>
-            <a class="button header-button" href="#reconcile">Сверить с кассой</a>
+            <a class="button button-accent" href="#monitoring">Как следить за машинами</a>
+            <a class="button header-button" href="#models">Совместимость моделей</a>
           </div>
         </div>
         <div class="signals">
@@ -67,24 +67,71 @@
       </div>
     </section>
 
+    <section class="layout section monitoring" id="monitoring" aria-labelledby="monitoring-title">
+      <div class="section-heading">
+        <h2 id="monitoring-title">Как следить за кофемашинами</h2>
+        <p>На точке показания смотрит сотрудник смены. При совместимом подключении управляющий получает данные по парку, а сервис может отслеживать ошибки.</p>
+      </div>
+      <div class="monitoring-views">
+        <article>
+          <h3>На экране машины</h3>
+          <p>У F2 Plus и M12 Plus есть счётчик порций. Снимайте показания в начале и конце смены. Сотрудник видит подсказки по уходу и может проверить, что нужно пополнить или промыть.</p>
+          <a class="text-link" href="#reconcile">Сверить выдачу с кассой</a>
+        </article>
+        <article>
+          <h3>В личном кабинете</h3>
+          <p>После подключения совместимой машины откройте карточку точки. Проверьте число порций, активные ошибки и время последней связи. По отчёту за период можно сравнить точки и спланировать обслуживание.</p>
+          <a class="text-link" href="#models">Посмотреть варианты подключения</a>
+        </article>
+        <article>
+          <h3>По уведомлениям</h3>
+          <p>Если выбранный сервис поддерживает нужные события, настройте оповещения для управляющего и сервиса. В «Телеметроне» для этого есть Telegram, почта и SMS.</p>
+          <a class="text-link" href="https://telemetron.ru/news/lk-update-2026-1/">Как устроены оповещения</a>
+        </article>
+      </div>
+
+      <div class="monitoring-data">
+        <h3>Какие данные использовать в работе</h3>
+        <dl>
+          <div>
+            <dt>Выдача и продажи</dt>
+            <dd>По счётчику видно, сколько порций приготовлено. Если сервис передаёт разбивку по напиткам и времени, сравните спрос в часы пик и состав меню. Продажи и выручку на точках с отдельной кассой сверяйте по её отчёту.</dd>
+          </div>
+          <div>
+            <dt>Ошибки и связь</dt>
+            <dd>По коду ошибки и времени события сервис понимает, что проверить. Если данные перестали поступать, смена проверяет связь и работу машины на месте.</dd>
+          </div>
+          <div>
+            <dt>Промывки и расход</dt>
+            <dd>Если машина передаёт события очистки, смотрите, когда запускались промывка и удаление накипи. Остатки зерна, молока и сухих ингредиентов в кабинете могут быть расчётными. Перед заказом попросите смену сверить их на точке.</dd>
+          </div>
+          <div>
+            <dt>Настройки меню</dt>
+            <dd>В некоторых конфигурациях рецепты можно обновлять удалённо. На пилоте проверьте настройки одного напитка на одной машине, прежде чем применять их к другим точкам.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
     <section id="models" class="layout section" aria-labelledby="models-title">
       <div class="section-heading">
         <h2 id="models-title">Подойдёт ли ваша кофемашина?</h2>
-        <p>Для подключения важны точная модификация, версия ПО и платёжный терминал. Список доступных сигналов зависит от конкретного автомата.</p>
+        <p>Для удалённого мониторинга сверяем точную модификацию, версию ПО, модуль связи и платёжный терминал. Набор данных и команд подтверждаем на подключённой машине.</p>
       </div>
       <div class="models">
         <article>
           <h3>Dr.Coffee F2 Plus</h3>
-          <p>Т‑Метр указывает серию F2 в списке поддерживаемых. Для PROXIMA F2 Plus уточним совместимость прошивки и модуля связи.</p>
+          <p>Т‑Метр указывает серию F2 в списке поддерживаемых. Подключение к сервису возможно по Wi‑Fi или через 4G. Для PROXIMA F2 Plus проверяем прошивку и модуль, затем тестируем передачу порций и ошибок. Для отчётов предусмотрена выгрузка в Excel. Учёт ингредиентов и удалённые настройки проверяем отдельно.</p>
           <a class="text-link" href="#contact" data-request="telemetry" data-model="F2 Plus">Подготовить заявку по F2 Plus</a>
         </article>
         <article>
           <h3>Dr.Coffee M12 Plus</h3>
-          <p>«Телеметрон» описывает передачу ошибок с M12. Для PROXIMA M12 Plus нужна отдельная проверка. Описанный USB‑комплект несовместим с терминалом Vendista.</p>
+          <p>«Телеметрон» описывает передачу ошибок с M12 через USB‑комплект «Оптима». Для PROXIMA M12 Plus сначала проверяем поддержку конкретной версии, затем смотрим, какие ошибки и предупреждения приходят. Если на машине стоит терминал Vendista, описанный USB‑комплект с ним несовместим.</p>
           <a class="text-link" href="#contact" data-request="telemetry" data-model="M12 Plus">Подготовить заявку по M12 Plus</a>
         </article>
       </div>
-      <p class="references">Документация поставщиков — <a href="https://tmetr.ru/coffee-machines/drcoffee">модели Т‑Метр</a> и <a href="https://telemetron.atlassian.net/wiki/spaces/TTS/pages/5518950402/Dr.Coffee%2BUSB">комплект «Телеметрон» для Dr.Coffee</a>.</p>
+      <p class="references">Dr.Coffee также описывает собственное облачное управление для <a href="https://www.drcoffee.com/ocs/m12.html">серии M12</a>. Для PROXIMA M12 Plus отдельно уточняем доступность кабинета и список функций для установленной версии ПО.</p>
+      <p class="references">Источники по моделям и подключению — <a href="https://drcoffee.pro/proxima_f2plus">F2 Plus</a>, <a href="https://drcoffee.pro/proxima_m12plus">M12 Plus</a>, <a href="https://www.tmetr.ru/coffee-machines/drcoffee">Т‑Метр</a>, <a href="https://telemetron.ru/telemetriya-dlya-dr-coffee/">возможности «Телеметрона»</a> и <a href="https://telemetron.atlassian.net/wiki/spaces/TTS/pages/5518950402/Dr.Coffee%2BUSB">инструкция по USB‑комплекту</a>.</p>
       <details class="compare" id="comparison">
         <summary>Чем отличаются F2 Plus и M12 Plus по нагрузке и размерам?</summary>
         <table>
@@ -121,7 +168,7 @@
       <h2 id="pilot-title" class="detail-section-title">Пилот на одной точке</h2>
       <ol class="detail-steps">
         <li><h3>Проверка оборудования</h3><p>Сверим маркировку машины и версию ПО. Уточним способ оплаты и доступность связи на точке. Если модуль подходит, согласуем пробное подключение.</p></li>
-        <li><h3>Тестовая смена</h3><p>Проверим, как учитываются напитки и какие предупреждения приходят. Сверим время событий с журналом смены и данными кассы.</p></li>
+        <li><h3>Тестовая смена</h3><p>Сравним показания на экране, в кабинете и в отчёте кассы за одну смену. Проверим, приходит ли оповещение об ошибке или потере связи и видна ли промывка, если этот сигнал поддерживается.</p></li>
         <li><h3>Решение для сети</h3><p>Определим, какие события видит управляющий, когда смене обращаться в сервис и какие модели нужно проверить отдельно.</p></li>
       </ol>
       <a class="text-link" href="/azs/#pilot-report">Сравнить показатели АЗС до и после запуска <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></a>
