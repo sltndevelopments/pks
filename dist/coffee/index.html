@@ -6,28 +6,30 @@
   <title>Кофе под вашей маркой | ПКС</title>
   <meta name="description" content="Производство кофе под собственной торговой маркой для сетей АЗС и общепита. Согласуем вкус, образец, фасовку и оформление до выпуска партии.">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#392334">
+  <meta name="theme-color" content="#190f15">
   <link rel="canonical" href="https://pks.tatar/coffee/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/details.css">
-  <script src="/site.js" defer></script>
+  <link rel="stylesheet" href="/style.css?v=espresso1">
+  <link rel="stylesheet" href="/details.css?v=espresso1">
+  <script src="/site.js?v=espresso1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
-  <div class="intro">
+  <div class="masthead" id="top">
     <header class="layout header">
       <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <nav class="navigation detail-nav" aria-label="Основное меню">
+      <nav class="navigation" id="nav" aria-label="Основное меню">
+        <a href="/#services">Услуги</a>
         <a href="/azs/">Для АЗС</a>
-        <a href="/horeca/">Общепит</a>
-        <a href="/service/">Сервис</a>
-        <a href="/coffee/" aria-current="page">Кофе под СТМ</a>
+        <a href="/horeca/">Для HoReCa</a>
+        <a href="/#case">Проект с «Татнефтью»</a>
+        <a href="/#answers">Вопросы</a>
       </nav>
-      <a class="button header-button" href="#contact">Связаться</a>
+      <a class="button hotline" href="/service/#breakdown" data-request="service"><svg class="icon wrench" aria-hidden="true"><use href="/assets/linework.svg#wrench"/></svg> Заявка в сервис</a>
+      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Основное меню"><span></span><span></span></button>
     </header>
   </div>
 
@@ -35,16 +37,16 @@
     <section class="intro detail-hero" aria-labelledby="page-title">
       <div class="layout detail-hero-layout">
         <div>
-          <h1 id="page-title">Кофе под вашей маркой</h1>
-          <p>Выпускаем кофе под маркой сети, кафе или ресторана. Согласуем вкус, фасовку и упаковку, затем выпустим партию по утверждённому образцу.</p>
+          <h1 id="page-title">Кофе под <em>вашей маркой</em></h1>
+          <p>Подбираем вкус для вашей кофейни, ресторана или сети АЗС. Вы утверждаете образец и упаковку, мы выпускаем партию кофе под вашей маркой.</p>
           <div class="detail-actions">
-          <a class="button button-accent" href="#contact" data-request="coffee">Обсудить первую партию</a>
-          <a class="button header-button" href="#yarat">Кейс «Ярат»</a>
+          <a class="button button-accent" href="#contact" data-request="coffee">Подготовить заявку</a>
+          <a class="button header-button" href="#yarat">Проект «Ярат»</a>
           </div>
         </div>
         <figure class="case-figure">
           <img src="/assets/coffee.webp" width="758" height="502" alt="Иллюстрация оформления двух пачек зернового кофе" fetchpriority="high">
-          <figcaption>Иллюстрация</figcaption>
+          <figcaption>Варианты упаковки зернового кофе · Иллюстрация</figcaption>
         </figure>
       </div>
     </section>
@@ -55,7 +57,7 @@
         <p>Согласуем вкус, параметры упаковки и график поставок под формат продаж и ожидаемый объём.</p>
       </div>
       <ol class="detail-steps detail-steps-four">
-        <li><h3>Собираем бриф</h3><p>Уточняем, где будут пить или покупать кофе, какой вкус нужен и сколько зерна потребуется.</p></li>
+        <li><h3>Уточняем задачу</h3><p>Уточняем, где будут пить или покупать кофе, какой вкус нужен и сколько зерна потребуется.</p></li>
         <li><h3>Утверждаем вкус</h3><p>Согласуем смесь и образец. Для кофейной зоны можно проверить вкус на машине, которая будет стоять на точке.</p></li>
         <li><h3>Выпускаем партию</h3><p>Фиксируем фасовку, объём и утверждённый макет упаковки в спецификации. Выпускаем кофе под вашей маркой.</p></li>
         <li><h3>Повторяем заказ</h3><p>Используем согласованную спецификацию для следующих поставок. Изменения по вкусу или упаковке подтверждаем вместе.</p></li>
@@ -65,8 +67,8 @@
       <div class="layout detail-case">
         <div class="case-content">
           <h2 id="yarat-title">«Ярат» для сети «Татнефть»</h2>
-          <p class="case-lede">Кофе под маркой сети для её АЗС.</p>
-          <p>В этом проекте ПКС выпускает кофе «Ярат», поставляет и обслуживает профессиональные кофемашины.</p>
+          <p class="case-lede">Выпускаем кофе под маркой сети для её АЗС.</p>
+          <p>Помимо выпуска кофе, ПКС поставляет и обслуживает кофемашины на станциях.</p>
           <a class="button button-accent" href="/azs/#tatneft">О проекте с «Татнефтью»</a>
         </div>
         <div class="detail-case-note">
@@ -81,10 +83,9 @@
         <div>
           <h2 id="contact-title">Обсудим вашу партию кофе</h2>
           <p>Подготовьте желаемый вкус, ориентировочный объём и информацию о макете упаковки. Если точного объёма пока нет, сообщите число точек.</p>
-          <p class="detail-small">Здесь открываются демонстрационные формы.</p>
         </div>
         <div class="contact-actions">
-          <a class="button button-dark" href="#contact" data-request="coffee">Открыть бриф на СТМ</a>
+          <a class="button button-dark" href="#contact" data-request="coffee">Заявка на СТМ</a>
         </div>
       </div>
     </section>
@@ -93,30 +94,37 @@
   <footer class="site-footer">
     <div class="layout footer-inner">
       <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <p>Головной офис в Казани<br>Работаем по всей России</p>
-      <p class="prototype-note">Прототип</p>
+      <nav aria-label="Услуги ПКС"><a href="/#equipment">Кофемашины</a><a href="/service/">Установка и ремонт</a><a href="/coffee/">Кофе под СТМ</a></nav>
+      <div><p>Казань · Работаем по всей России</p><p class="prototype-note">Изображения иллюстративные</p></div>
     </div>
   </footer>
 
-  <dialog class="request" aria-labelledby="request-title">
+  <dialog class="request" aria-labelledby="request-title" aria-describedby="request-note">
     <form method="dialog">
-      <button class="close" type="button" aria-label="Закрыть форму">×</button>
-      <h2 id="request-title"></h2>
-      <p class="demo-note">Демонстрационная форма. Вводите тестовые данные. Они не отправляются.</p>
-      <div class="project-fields">
-        <label>Рабочая почта или телефон<input required maxlength="120" placeholder="Например, demo@example.com"></label>
-        <label>Коротко о задаче <span class="optional">необязательно</span><textarea maxlength="1000" rows="3" placeholder="Например, кофе для 6 точек, шоколадный профиль, упаковка 1 кг, макет готов"></textarea></label>
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <h2 id="request-title">Подготовить заявку</h2>
+      <p id="request-note">Составьте текст и сохраните его. Отправка в ПКС пока недоступна.</p>
+      <label>Задача<select name="topic">
+        <option value="equipment">Подобрать кофемашину</option>
+        <option value="service">Установка или ремонт</option>
+        <option value="maintenance">Обслуживание парка</option>
+        <option value="coffee">Кофе под своей маркой</option>
+        <option value="pilot">Пилот для сети АЗС</option>
+        <option value="project">Другой проект</option>
+      </select></label>
+      <div id="request-fields"></div>
+      <button class="button button-dark" type="submit">Составить заявку <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></button>
+      <div class="draft" hidden>
+        <label>Текст заявки<textarea rows="6" readonly></textarea></label>
+        <div class="contact-actions">
+          <button type="button" class="button button-dark copy">Скопировать</button>
+          <a class="button button-light download" download="pks.txt">Скачать текст</a>
+        </div>
+        <p role="status" class="form-result"></p>
       </div>
-      <div class="service-fields" hidden>
-        <label>Город<input required maxlength="120" placeholder="Например, Казань"></label>
-        <label>Телефон<input required type="tel" inputmode="tel" maxlength="32" placeholder="+7 900 000-00-00"></label>
-        <label>Что случилось с машиной?<textarea required maxlength="1000" minlength="2" rows="3" placeholder="Например, машина включается, но не готовит напитки"></textarea></label>
-      </div>
-      <button class="button button-dark demo-submit" type="submit">Проверить заявку</button>
-      <p class="form-result" role="status"></p>
     </form>
   </dialog>
 </body>

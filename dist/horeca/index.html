@@ -6,28 +6,31 @@
   <title>Кофемашины и сервис для общепита | ПКС</title>
   <meta name="description" content="Подбор кофемашин для кафе, ресторанов и столовых. Оснащение новой точки, обновление действующей кофейной зоны и обслуживание сети заведений.">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#392334">
+  <meta name="theme-color" content="#190f15">
   <link rel="canonical" href="https://pks.tatar/horeca/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/details.css">
-  <script src="/site.js" defer></script>
+  <link rel="stylesheet" href="/style.css?v=espresso1">
+  <link rel="stylesheet" href="/details.css?v=espresso1">
+  <script src="/site.js?v=espresso1" defer></script>
+  <script src="/costs.js?v=espresso1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
-  <div class="intro">
+  <div class="masthead" id="top">
     <header class="layout header">
       <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <nav class="navigation detail-nav" aria-label="Основное меню">
+      <nav class="navigation" id="nav" aria-label="Основное меню">
+        <a href="/#services">Услуги</a>
         <a href="/azs/">Для АЗС</a>
-        <a href="/horeca/" aria-current="page">Общепит</a>
-        <a href="/service/">Сервис</a>
-        <a href="/coffee/">Кофе под СТМ</a>
+        <a href="/horeca/" aria-current="page">Для HoReCa</a>
+        <a href="/#case">Проект с «Татнефтью»</a>
+        <a href="/#answers">Вопросы</a>
       </nav>
-      <a class="button header-button" href="#contact">Связаться</a>
+      <a class="button hotline" href="/service/#breakdown" data-request="service"><svg class="icon wrench" aria-hidden="true"><use href="/assets/linework.svg#wrench"/></svg> Заявка в сервис</a>
+      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Основное меню"><span></span><span></span></button>
     </header>
   </div>
 
@@ -35,7 +38,7 @@
     <section class="intro detail-hero" aria-labelledby="page-title">
       <div class="layout detail-hero-layout">
         <div>
-          <h1 id="page-title">Кофемашины и сервис для общепита</h1>
+          <h1 id="page-title">Кофемашины и сервис <em>для общепита</em></h1>
           <p>Подбираем и запускаем кофемашины для кафе, ресторанов и столовых. Учитываем меню, место установки и спрос в часы пик.</p>
           <div class="detail-actions">
           <a class="button button-accent" href="#opening">Открываем точку</a>
@@ -44,13 +47,13 @@
         </div>
         <figure class="case-figure">
           <img src="/assets/coffee-automate-equipment.webp" width="820" height="547" alt="Пример профессиональной кофемашины с сенсорным экраном и зоной выдачи" fetchpriority="high">
-          <figcaption>Иллюстрация</figcaption>
+          <figcaption>Автоматическая кофемашина на стойке · Иллюстрация</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="layout section" aria-labelledby="horeca-scenarios">
-      <h2 class="detail-section-title" id="horeca-scenarios">Подберём решение под ваш формат</h2>
+      <h2 class="detail-section-title" id="horeca-scenarios">Что нужно вашему заведению?</h2>
       <div class="business-grid">
         <article id="opening">
           <h3>Открываем точку</h3>
@@ -73,13 +76,17 @@
       <div class="layout detail-cost">
         <div>
           <h2 id="horeca-cost">Затраты на чашку эспрессо</h2>
-          <p>Условный расчёт. Порция зерна 9 г по 1 200 ₽/кг стоит 10,80 ₽. Оборудование и сервис в примере стоят 12 000 ₽ в месяц. Распределяем эту сумму на проданные за месяц чашки.</p>
-          <p class="detail-small">В примере учтены зерно, оборудование и сервис. Стаканы, вода, электроэнергия, работа персонала, списания и налоги считаются отдельно.</p>
+          <p>Укажите цену зерна, вес порции и сколько чашек вы продаёте за месяц. Мы разделим месячные расходы на оборудование и сервис между всеми чашками и прибавим стоимость зерна.</p>
+          <p class="detail-small">Стаканы, вода, энергия, работа персонала, списания и налоги в расчёт не входят.</p>
         </div>
-        <dl class="detail-cost-values">
-          <div><dt>При 2 000 чашек в месяц</dt><dd>16,80 ₽<span> на чашку</span></dd></div>
-          <div><dt>При 1 000 чашек в месяц</dt><dd>22,80 ₽<span> на чашку</span></dd></div>
-        </dl>
+        <form class="costs" id="espresso">
+          <label>Зерно, ₽ за кг<input name="price" inputmode="decimal" maxlength="10" required></label>
+          <label>Порция, г<input name="grams" inputmode="decimal" maxlength="8" required></label>
+          <label>Оборудование и сервис, ₽ в месяц<input name="fixed" inputmode="decimal" maxlength="12" required></label>
+          <label>Чашек в месяц<input name="cups" inputmode="numeric" maxlength="9" required></label>
+          <p>На одну чашку <output>—</output></p>
+          <small role="status"></small>
+        </form>
       </div>
     </section>
 
@@ -88,10 +95,9 @@
         <div>
           <h2 id="contact-title">Обсудим вашу кофейную зону</h2>
           <p>Для подбора укажите формат заведения, меню, текущую машину и примерную нагрузку в часы пик.</p>
-          <p class="detail-small">Здесь открываются демонстрационные формы.</p>
         </div>
         <div class="contact-actions">
-          <a class="button button-dark" href="#opening" data-request="equipment">Обсудить подбор</a>
+          <a class="button button-dark" href="#opening" data-request="equipment">Подобрать кофемашину</a>
           <a class="button button-light" href="/coffee/">Кофе под вашей маркой</a>
         </div>
       </div>
@@ -101,30 +107,37 @@
   <footer class="site-footer">
     <div class="layout footer-inner">
       <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <p>Головной офис в Казани<br>Работаем по всей России</p>
-      <p class="prototype-note">Прототип</p>
+      <nav aria-label="Услуги ПКС"><a href="/#equipment">Кофемашины</a><a href="/service/">Установка и ремонт</a><a href="/coffee/">Кофе под СТМ</a></nav>
+      <div><p>Казань · Работаем по всей России</p><p class="prototype-note">Изображения иллюстративные</p></div>
     </div>
   </footer>
 
-  <dialog class="request" aria-labelledby="request-title">
+  <dialog class="request" aria-labelledby="request-title" aria-describedby="request-note">
     <form method="dialog">
-      <button class="close" type="button" aria-label="Закрыть форму">×</button>
-      <h2 id="request-title"></h2>
-      <p class="demo-note">Демонстрационная форма. Вводите тестовые данные. Они не отправляются.</p>
-      <div class="project-fields">
-        <label>Рабочая почта или телефон<input required maxlength="120" placeholder="Например, demo@example.com"></label>
-        <label>Коротко о задаче <span class="optional">необязательно</span><textarea maxlength="1000" rows="3" placeholder="Например, кафе на 40 мест, капучино и американо, 30 чашек в пиковый час"></textarea></label>
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <h2 id="request-title">Подготовить заявку</h2>
+      <p id="request-note">Составьте текст и сохраните его. Отправка в ПКС пока недоступна.</p>
+      <label>Задача<select name="topic">
+        <option value="equipment">Подобрать кофемашину</option>
+        <option value="service">Установка или ремонт</option>
+        <option value="maintenance">Обслуживание парка</option>
+        <option value="coffee">Кофе под своей маркой</option>
+        <option value="pilot">Пилот для сети АЗС</option>
+        <option value="project">Другой проект</option>
+      </select></label>
+      <div id="request-fields"></div>
+      <button class="button button-dark" type="submit">Составить заявку <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></button>
+      <div class="draft" hidden>
+        <label>Текст заявки<textarea rows="6" readonly></textarea></label>
+        <div class="contact-actions">
+          <button type="button" class="button button-dark copy">Скопировать</button>
+          <a class="button button-light download" download="pks.txt">Скачать текст</a>
+        </div>
+        <p role="status" class="form-result"></p>
       </div>
-      <div class="service-fields" hidden>
-        <label>Город<input required maxlength="120" placeholder="Например, Казань"></label>
-        <label>Телефон<input required type="tel" inputmode="tel" maxlength="32" placeholder="+7 900 000-00-00"></label>
-        <label>Что случилось с машиной?<textarea required maxlength="1000" minlength="2" rows="3" placeholder="Например, машина включается, но не готовит напитки"></textarea></label>
-      </div>
-      <button class="button button-dark demo-submit" type="submit">Проверить заявку</button>
-      <p class="form-result" role="status"></p>
     </form>
   </dialog>
 </body>

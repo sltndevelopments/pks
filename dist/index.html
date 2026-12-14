@@ -6,7 +6,7 @@
   <title>Кофемашины, сервис и кофе под СТМ | ПрофКофеСервис</title>
   <meta name="description" content="ПКС подбирает, устанавливает и обслуживает кофемашины для АЗС и общепита. Продажа, аренда или машина при закупке кофе. Изготавливаем кофе под вашей маркой.">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#392334">
+  <meta name="theme-color" content="#190f15">
   <link rel="canonical" href="https://pks.tatar/">
   <link rel="icon" type="image/png" href="./assets/icon.png">
   <meta property="og:type" content="website">
@@ -15,9 +15,9 @@
   <meta property="og:title" content="ПрофКофеСервис — кофемашины, сервис и кофе под СТМ">
   <meta property="og:description" content="Подбираем, устанавливаем и обслуживаем кофемашины для АЗС и общепита. Отдельно изготавливаем кофе под вашей маркой.">
   <meta property="og:url" content="https://pks.tatar/">
-  <meta property="og:image" content="https://pks.tatar/assets/coffee-automate-hero.webp">
-  <meta property="og:image:alt" content="Автоматическая кофемашина с сенсорным экраном наливает эспрессо в абрикосовую чашку">
-  <link rel="stylesheet" href="./style.css">
+  <meta property="og:image" content="https://pks.tatar/assets/pks-espresso.webp">
+  <meta property="og:image:alt" content="Чашка ПКС под двойным носиком кофемашины">
+  <link rel="stylesheet" href="./style.css?v=espresso1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -77,181 +77,111 @@
     ]
   }
   </script>
-  <script src="./site.js" defer></script>
+  <script src="./site.js?v=espresso1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
-  <div class="intro">
-    <header class="layout header" id="top">
-      <a class="brand" href="#top" aria-label="ПрофКофеСервис, главная">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+  <div class="masthead" id="top">
+    <header class="layout header">
+      <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <nav class="navigation" aria-label="Основное меню">
-        <a href="#services">Услуги</a>
+      <nav class="navigation" id="nav" aria-label="Основное меню">
+        <a href="/#services">Услуги</a>
         <a href="/azs/">Для АЗС</a>
-        <a href="/horeca/">Общепит</a>
-        <a href="#case">Проекты</a>
+        <a href="/horeca/">Для HoReCa</a>
+        <a href="/#case">Проект с «Татнефтью»</a>
+        <a href="/#answers">Вопросы</a>
       </nav>
-      <a class="button header-button" href="#contact">Связаться с ПКС</a>
+      <a class="button hotline" href="/service/#breakdown" data-request="service"><svg class="icon wrench" aria-hidden="true"><use href="/assets/linework.svg#wrench"/></svg> Заявка в сервис</a>
+      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Основное меню"><span></span><span></span></button>
     </header>
-
   </div>
 
   <main id="main">
-    <div class="intro">
-      <section class="hero" aria-labelledby="headline">
-        <picture class="hero-visual">
-          <source media="(max-width: 640px)" srcset="./assets/coffee-automate-mobile.webp">
-          <img src="./assets/coffee-automate-hero.webp" width="1450" height="967" alt="Автоматическая кофемашина с сенсорным экраном наливает кофе в чашку" fetchpriority="high">
-        </picture>
-        <div class="layout hero-layout">
-          <div class="hero-content">
-            <p class="hero-audience">Для АЗС и общепита</p>
-            <h1 id="headline">Кофемашины, сервис<br> <em>и кофе под СТМ</em></h1>
-            <nav class="hero-offers" aria-label="Направления ПКС">
-              <a class="hero-offer" href="#equipment" data-request="equipment">
-                <strong>Кофемашины</strong>
-                <span>Покупка, аренда или предоставление при регулярной закупке кофе.</span>
-              </a>
-              <a class="hero-offer" href="/service/">
-                <strong>Сервис</strong>
-                <span>Установка и ремонт профессиональных кофемашин.</span>
-              </a>
-              <a class="hero-offer" href="/coffee/">
-                <strong>Кофе под СТМ</strong>
-                <span>Изготавливаем кофе под вашей маркой.</span>
-              </a>
-            </nav>
-          </div>
-        </div>
-      </section>
-      <div class="location-strip">
-        <div class="layout location-inner">
-          <p><span class="location-dot" aria-hidden="true"></span><strong>Казань</strong><span>Головной офис</span></p>
-          <p><span class="location-dot" aria-hidden="true"></span><strong>Вся Россия</strong><span>Территория работы</span></p>
-        </div>
+    <section class="hero" aria-labelledby="headline">
+      <picture class="extraction">
+        <source media="(max-width: 700px)" srcset="/assets/pks-espresso-small.webp">
+        <img src="/assets/pks-espresso.webp" width="1536" height="1024" alt="Две струи эспрессо наполняют абрикосовую чашку ПКС" fetchpriority="high">
+      </picture>
+      <div class="layout hero-body">
+        <h1 id="headline">Кофемашины,<br>сервис и кофе<br><em>для АЗС и HoReCa</em></h1>
+        <a class="button button-accent" href="#equipment" data-request="equipment">Подобрать кофемашину <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></a>
       </div>
-    </div>
+      <nav class="layout offers" id="services" aria-label="Услуги ПКС">
+        <a href="#equipment"><svg class="icon machine" aria-hidden="true"><use href="/assets/linework.svg#machine"/></svg><div><strong>Кофемашины</strong><span>Купить, арендовать или получить при закупке кофе</span></div><svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#diagonal"/></svg></a>
+        <a id="service" href="/service/"><svg class="icon repair" aria-hidden="true"><use href="/assets/linework.svg#repair"/></svg><div><strong>Сервис</strong><span>Установка, обслуживание и ремонт кофемашин</span></div><svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#diagonal"/></svg></a>
+        <a id="coffee" href="/coffee/"><svg class="icon pack" aria-hidden="true"><use href="/assets/linework.svg#pack"/></svg><div><strong>Кофе под СТМ</strong><span>Производство и фасовка кофе под вашей маркой</span></div><svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#diagonal"/></svg></a>
+      </nav>
+    </section>
 
-    <section class="layout services section" id="services" aria-labelledby="services-title">
-      <div class="section-heading">
-        <h2 id="services-title">Чем можем помочь</h2>
-        <p>Для одной точки или целой сети.<br class="wide"> Каждую услугу можно заказать отдельно.</p>
-      </div>
-      <div class="cards">
-        <article class="card" id="equipment">
-          <img class="card-photo" src="./assets/coffee-automate-equipment.webp" width="820" height="547" alt="Автоматическая кофемашина с экраном выбора напитков и зоной выдачи" loading="lazy">
-          <div class="card-content">
-            <h3>Подбор кофемашин</h3>
-            <p>Подбираем автомат с сенсорным экраном под меню и поток гостей. Кофемашину можно купить, взять в аренду или получить в пользование при регулярной закупке кофе.</p>
-            <a class="text-link" href="#contact" data-request="equipment">Подобрать кофемашину</a>
-          </div>
-        </article>
-        <article class="card" id="service">
-          <img class="card-photo" src="./assets/service.webp" width="758" height="502" alt="Инженер проверяет внутренние узлы кофемашины" loading="lazy">
-          <div class="card-content">
-            <h3>Установка и ремонт</h3>
-            <p>Устанавливаем и настраиваем новые машины, ремонтируем и обслуживаем действующие. Для сети согласуем график обслуживания парка.</p>
-            <a class="text-link" href="/service/">Как работает сервис</a>
-          </div>
-        </article>
-        <article class="card" id="coffee">
-          <img class="card-photo" src="./assets/coffee.webp" width="758" height="502" alt="Образцы упаковки зернового кофе в баклажановом и абрикосовом цветах" loading="lazy">
-          <div class="card-content">
-            <h3>Кофе под вашей маркой</h3>
-            <p>Вместе определяем вкус, фасовку и объём. Вы утверждаете образец и оформление упаковки, ПКС выпускает партию под вашей маркой.</p>
-            <a class="text-link" href="/coffee/">Как заказать кофе под СТМ</a>
-          </div>
-        </article>
+    <section class="proof" id="case" aria-labelledby="case-title">
+      <div class="layout proof-inner">
+        <h2 id="case-title">ПКС <span>×</span> Татнефть</h2>
+        <p>Для АЗС «Татнефти» поставляем и обслуживаем кофемашины, выпускаем кофе «Ярат» под маркой сети.</p>
+        <a class="text-link" href="/azs/#tatneft">О проекте <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></a>
       </div>
     </section>
 
-    <section class="case-band" aria-labelledby="case-title" id="case">
-      <div class="layout case-layout">
-        <div class="case-content">
-          <p class="eyebrow case-tag"><span aria-hidden="true"></span>Федеральный проект</p>
-          <h2 id="case-title">ПКС × «Татнефть»</h2>
-          <p class="case-lede">Кофейная программа для АЗС по всей России.</p>
-          <p>ПКС поставляет и обслуживает профессиональные кофемашины, выпускает кофе «Ярат» под маркой сети.</p>
-          <a class="button button-accent" href="#contact" data-request="pilot">Обсудить пилот для сети</a>
+    <section class="layout section equipment" id="equipment" aria-labelledby="equipment-title">
+      <figure><img src="/assets/coffee-automate-equipment.webp" width="820" height="547" alt="Автоматическая кофемашина на стойке самообслуживания" loading="lazy">
+        <figcaption>Пример кофейной зоны самообслуживания</figcaption>
+      </figure>
+      <div>
+        <h2 id="equipment-title">Как получить кофемашину</h2>
+        <p>Подбираем модель под меню, место на стойке и число заказов в час пик. Вы выбираете, как платить за оборудование.</p>
+        <div class="questions">
+          <details name="terms" open><summary>Купить</summary><p>Машина переходит в вашу собственность. Установку, настройку и дальнейший сервис можно заказать у ПКС.</p></details>
+          <details name="terms"><summary>Взять в аренду</summary><p>Вы платите за пользование машиной. До установки согласуем срок, размер платежей и перечень работ, которые входят в аренду.</p></details>
+          <details name="terms"><summary>Получить при закупке кофе</summary><p>Вы регулярно закупаете зерно у ПКС, а мы предоставляем машину в пользование. Объём закупки, график поставок и условия сервиса согласуем заранее.</p></details>
         </div>
-        <figure class="case-figure">
-          <img src="./assets/station.webp" width="758" height="502" alt="Иллюстрация современной АЗС с освещённой кофейной зоной" loading="lazy">
-          <figcaption>Иллюстрация</figcaption>
-        </figure>
+        <a class="button button-dark" href="#contact" data-request="equipment">Подобрать кофемашину <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></a>
       </div>
     </section>
 
-    <section class="layout business section" id="business" aria-labelledby="business-title">
-      <div class="section-heading">
-        <h2 id="business-title">Для АЗС и общепита</h2>
+    <section class="business section" id="business" aria-labelledby="business-title">
+      <div class="layout">
+        <h2 id="business-title">Где будут готовить кофе?</h2>
+        <div class="contexts">
+          <a href="/azs/">
+            <img src="/assets/station.webp" alt="АЗС с магазином" loading="lazy" width="758" height="502">
+            <h3>На АЗС <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#diagonal"/></svg></h3>
+            <p>Самообслуживание, единые рецепты на станциях, еда с собой и запуск на нескольких АЗС для оценки спроса.</p>
+          </a>
+          <a href="/horeca/">
+            <img src="/assets/coffee-automate-hero.webp" alt="Кофемашина у витрины с выпечкой" loading="lazy" width="1450" height="967">
+            <h3>В кафе или ресторане <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#diagonal"/></svg></h3>
+            <p>Подбор оборудования для новой точки, проверка действующей машины и расчёт затрат на чашку.</p>
+          </a>
+        </div>
       </div>
-      <div class="business-grid">
-        <article>
-          <h3>Для сетей АЗС</h3>
-          <p>Оснастим несколько типовых станций для пилота или возьмём на обслуживание действующий парк. Согласуем комплектацию, настройки напитков, поставки кофе и график обслуживания для выбранных точек.</p>
-          <a class="text-link" href="/azs/">Предложение для сетей АЗС</a>
-        </article>
-        <article>
-          <h3>Для кафе и ресторанов</h3>
-          <p>Подберём автомат под ваше меню, место установки и поток гостей в час пик. Гость выбирает напиток на экране, машина готовит и наливает кофе сама.</p>
-          <a class="text-link" href="/horeca/">Предложение для кафе и ресторанов</a>
-        </article>
-      </div>
-      <details class="example">
-        <summary>Посмотреть пример задания на подбор</summary>
-        <dl>
-          <div><dt>Точка</dt><dd>Кофейная зона самообслуживания на АЗС.</dd></div>
-          <div><dt>Меню и нагрузка</dt><dd>Эспрессо и молочные напитки, 35 чашек в пиковый час.</dd></div>
-          <div><dt>Что сверить</dt><dd>Место для автомата, электропитание, подключение воды и слива.</dd></div>
-        </dl>
-        <p>Условный пример. При одинаковом объёме продаж можно сравнить стоимость чашки с учётом расхода зерна, цены оборудования и обслуживания.</p>
-      </details>
     </section>
 
     <section class="layout answers section" id="answers" aria-labelledby="answers-title">
-      <div class="answers-head">
-        <h2 id="answers-title">Вопросы перед стартом</h2>
-        <p>Что подготовить для подбора, выезда или выпуска кофе.</p>
+      <div>
+        <h2 id="answers-title">Частые вопросы</h2>
+        <p><svg class="icon pin" aria-hidden="true"><use href="/assets/linework.svg#pin"/></svg> Головной офис в Казани</p>
       </div>
       <div class="questions">
         <details open>
-          <summary>На каких условиях можно получить кофемашину?</summary>
-          <p>При покупке машина переходит в вашу собственность. При аренде вы платите за пользование. Также ПКС может предоставить машину в пользование, если вы регулярно закупаете у нас кофе. Условия согласуем для вашей точки.</p>
+          <summary>Можно заказать только ремонт?</summary>
+          <p>Да, мы работаем и с уже установленными кофемашинами. Укажите город, опишите неисправность и, если возможно, добавьте модель и код ошибки с экрана. <a href="/service/">Как проходит ремонт</a></p>
         </details>
-        <details>
-          <summary>В каких регионах работает ПКС?</summary>
-          <p>ПКС работает по всей России. Головной офис находится в Казани. Условия выезда и обслуживания согласуем по адресу объекта и модели машины.</p>
-        </details>
-        <details>
-          <summary>Можно обратиться с уже установленной кофемашиной?</summary>
-          <p>Да. Укажите город, модель и что случилось с машиной. Условия и сроки выезда согласуем по адресу и модели. Если нужен регулярный сервис для сети, обсудим график обслуживания парка.</p>
-        </details>
-        <details>
-          <summary>Что нужно для подбора автоматической кофемашины?</summary>
-          <p>Назовите формат точки, ожидаемый поток, меню и пиковую нагрузку. Если кофейная зона уже работает, укажите текущую модель и где установлена машина.</p>
-        </details>
-        <details>
-          <summary>Как гость получает кофе без бариста?</summary>
-          <p>Гость ставит стакан в зону выдачи и выбирает напиток на сенсорном экране. Машина перемалывает зерно, готовит и наливает кофе автоматически.</p>
-        </details>
-        <details>
-          <summary>Как заказать кофе под своей маркой?</summary>
-          <p>Укажите формат точки, желаемый вкус, объём партии и есть ли у вас макет упаковки. Согласуем образец, фасовку и оформление до выпуска партии.</p>
-        </details>
+        <details><summary>В какие регионы выезжают инженеры?</summary><p>ПКС работает по всей России. Условия и срок выезда уточняем по адресу точки и модели машины.</p></details>
+        <details><summary>Что нужно для запуска кофе под своей маркой?</summary><p>Расскажите, какие напитки готовите, какой вкус вам нравится и сколько кофе нужно. Если объём неизвестен, укажите число точек. Перед выпуском партии согласуем образец, фасовку и макет упаковки. <a href="/coffee/">Этапы запуска СТМ</a></p></details>
+        <details><summary>Можно начать с нескольких АЗС?</summary><p>Да. Выберем станции с разной нагрузкой и сравним продажи, затраты на чашку и простои до и после запуска. <a href="/azs/#pilot-report">Как оценить результат</a></p></details>
       </div>
     </section>
 
     <section class="contact-band" id="contact" aria-labelledby="contact-title">
       <div class="layout contact-inner">
         <div>
-          <h2 id="contact-title">Обсудим вашу точку или сеть</h2>
-          <p>Расскажите, нужно ли отремонтировать машину, оснастить новую точку или выпустить кофе под вашей маркой.</p>
+          <h2 id="contact-title">Подготовьте заявку в ПКС</h2>
+          <p>Выберите задачу и заполните короткую форму. Текст можно скопировать или сохранить.</p>
         </div>
         <div class="contact-actions">
-          <a class="button button-dark" href="#services" data-request="project">Обсудить проект</a>
-          <a class="button button-light" href="#service" data-request="service">Вызвать инженера</a>
+          <a class="button button-dark" href="#services" data-request="project">Составить заявку <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></a>
         </div>
       </div>
     </section>
@@ -259,31 +189,38 @@
 
   <footer class="site-footer">
     <div class="layout footer-inner">
-      <a class="brand" href="#top" aria-label="ПрофКофеСервис, наверх">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+      <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <p>Головной офис в Казани<br>Работаем по всей России</p>
-      <p class="prototype-note">Прототип · Фотографии иллюстративные</p>
+      <nav aria-label="Услуги ПКС"><a href="/#equipment">Кофемашины</a><a href="/service/">Установка и ремонт</a><a href="/coffee/">Кофе под СТМ</a></nav>
+      <div><p>Казань · Работаем по всей России</p><p class="prototype-note">Изображения иллюстративные</p></div>
     </div>
   </footer>
 
-  <dialog class="request" aria-labelledby="request-title">
+  <dialog class="request" aria-labelledby="request-title" aria-describedby="request-note">
     <form method="dialog">
-      <button class="close" type="button" aria-label="Закрыть форму">×</button>
-      <h2 id="request-title"></h2>
-      <p class="demo-note">Демонстрационная форма. Вводите тестовые данные. Они не отправляются.</p>
-      <div class="project-fields">
-        <label>Рабочая почта или телефон<input required maxlength="120" placeholder="Например, demo@example.com"></label>
-        <label>Коротко о задаче <span class="optional">необязательно</span><textarea maxlength="1000" rows="3"></textarea></label>
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <h2 id="request-title">Подготовить заявку</h2>
+      <p id="request-note">Составьте текст и сохраните его. Отправка в ПКС пока недоступна.</p>
+      <label>Задача<select name="topic">
+        <option value="equipment">Подобрать кофемашину</option>
+        <option value="service">Установка или ремонт</option>
+        <option value="maintenance">Обслуживание парка</option>
+        <option value="coffee">Кофе под своей маркой</option>
+        <option value="pilot">Пилот для сети АЗС</option>
+        <option value="project">Другой проект</option>
+      </select></label>
+      <div id="request-fields"></div>
+      <button class="button button-dark" type="submit">Составить заявку <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></button>
+      <div class="draft" hidden>
+        <label>Текст заявки<textarea rows="6" readonly></textarea></label>
+        <div class="contact-actions">
+          <button type="button" class="button button-dark copy">Скопировать</button>
+          <a class="button button-light download" download="pks.txt">Скачать текст</a>
+        </div>
+        <p role="status" class="form-result"></p>
       </div>
-      <div class="service-fields" hidden>
-        <label>Город<input required maxlength="120" placeholder="Например, Казань"></label>
-        <label>Телефон<input required type="tel" inputmode="tel" maxlength="32" placeholder="+7 900 000-00-00"></label>
-        <label>Какая работа нужна?<textarea required maxlength="1000" minlength="2" rows="3" placeholder="Например, установить машину или устранить неисправность"></textarea></label>
-      </div>
-      <button class="button button-dark demo-submit" type="submit">Проверить заявку</button>
-      <p class="form-result" role="status"></p>
     </form>
   </dialog>
 </body>

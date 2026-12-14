@@ -6,7 +6,7 @@
   <title>Кофейные зоны и еда с собой для сетей АЗС | ПКС</title>
   <meta name="description" content="Кофейная программа для сетей АЗС. Оснащение точек, сервис кофемашин, кофе под маркой сети, единое меню и пилот с оценкой продаж. Кейс «Ярат».">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#392334">
+  <meta name="theme-color" content="#190f15">
   <link rel="canonical" href="https://pks.tatar/azs/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
   <meta property="og:type" content="website">
@@ -17,8 +17,8 @@
   <meta property="og:url" content="https://pks.tatar/azs/">
   <meta property="og:image" content="https://pks.tatar/assets/station.webp">
   <meta property="og:image:alt" content="Иллюстрация АЗС с магазином и кофейной зоной">
-  <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="./azs.css">
+  <link rel="stylesheet" href="/style.css?v=espresso1">
+  <link rel="stylesheet" href="./azs.css?v=espresso1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,24 +49,27 @@
     ]
   }
   </script>
-  <script src="/site.js" defer></script>
+  <script src="/site.js?v=espresso1" defer></script>
   <script src="./food-catalog.js" defer></script>
+  <script src="/costs.js?v=espresso1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
-  <div class="intro">
-    <header class="layout header" id="top">
+  <div class="masthead" id="top">
+    <header class="layout header">
       <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <nav class="navigation azs-navigation" aria-label="Разделы страницы для АЗС">
-        <a href="#coffee-zone">Кофейная зона</a>
-        <a href="#food">Еда с собой</a>
-        <a href="#tatneft">Кейс</a>
-        <a href="#pilot">Пилот</a>
+      <nav class="navigation" id="nav" aria-label="Основное меню">
+        <a href="/#services">Услуги</a>
+        <a href="/azs/" aria-current="page">Для АЗС</a>
+        <a href="/horeca/">Для HoReCa</a>
+        <a href="/#case">Проект с «Татнефтью»</a>
+        <a href="/#answers">Вопросы</a>
       </nav>
-      <a class="button header-button" href="#contact" data-request="pilot">Обсудить пилот</a>
+      <a class="button hotline" href="/service/#breakdown" data-request="service"><svg class="icon wrench" aria-hidden="true"><use href="/assets/linework.svg#wrench"/></svg> Заявка в сервис</a>
+      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Основное меню"><span></span><span></span></button>
     </header>
   </div>
 
@@ -75,25 +78,22 @@
       <div class="layout azs-hero-grid">
         <div class="azs-hero-content">
           <h1 id="azs-title">Кофе и еда с&nbsp;собой <em>для сетей АЗС</em></h1>
-          <p>Запускаем кофейные зоны под маркой сети. Устанавливаем кофемашины, выпускаем кофе, настраиваем единые рецепты и обслуживаем оборудование. Для магазина подберём еду с собой из каталога «Казанских Деликатесов».</p>
+          <p>Ставим и обслуживаем кофемашины, настраиваем единые рецепты и выпускаем кофе под маркой сети. Для магазина подберём еду с собой.</p>
           <div class="azs-actions">
-            <a class="button button-accent" href="#contact" data-request="pilot">Обсудить пилот</a>
-            <a class="azs-link-light" href="#tatneft">Кейс «Татнефти»</a>
+            <a class="button button-accent" href="#contact" data-request="pilot">Заявка на пилот</a>
+            <a class="azs-link-light" href="#tatneft">Проект с «Татнефтью»</a>
           </div>
         </div>
         <figure class="azs-hero-photo">
           <img src="/assets/station.webp" width="758" height="502" alt="АЗС с магазином и освещённой кофейной зоной в вечернее время" fetchpriority="high">
-          <figcaption>Иллюстрация</figcaption>
+          <figcaption>АЗС с магазином и кофейной зоной · Иллюстрация</figcaption>
         </figure>
       </div>
     </section>
 
-    <div class="intro location-strip">
-      <div class="layout location-inner">
-        <p><span class="location-dot" aria-hidden="true"></span><strong>Казань</strong><span>Головной офис</span></p>
-        <p><span class="location-dot" aria-hidden="true"></span><strong>Вся Россия</strong><span>Территория работы</span></p>
-      </div>
-    </div>
+    <nav class="layout subnav" aria-label="На этой странице">
+      <a href="#coffee-zone">Кофейная зона</a><a href="#equipment-options">Условия</a><a href="#formats">Форматы</a><a href="#tatneft">«Ярат»</a><a href="#food">Еда с собой</a><a href="#pilot">Пилот</a>
+    </nav>
 
     <section class="layout section azs-coffee" id="coffee-zone" aria-labelledby="coffee-title">
       <div class="section-heading">
@@ -220,8 +220,8 @@
           <p class="eyebrow case-tag"><span aria-hidden="true"></span>Федеральный проект</p>
           <h2 id="tatneft-title">ПКС × «Татнефть»</h2>
           <p class="case-lede">Кофейная программа «Ярат» на АЗС сети.</p>
-          <p>Проект по всей России объединяет поставку оборудования, техническое обслуживание и выпуск кофе под маркой заказчика.</p>
-          <a class="button button-accent" href="#contact" data-request="pilot">Обсудить похожий проект</a>
+          <p>ПКС отвечает за оборудование и за кофе, который гости покупают на станциях сети.</p>
+          <a class="button button-accent" href="#contact" data-request="pilot">Подготовить похожий проект</a>
         </div>
         <dl class="azs-case-scope">
           <div>
@@ -299,44 +299,42 @@
         </div>
         <article class="azs-report" id="pilot-report" aria-labelledby="pilot-report-title">
           <div class="azs-report-heading">
-            <h3 id="pilot-report-title">Пример отчёта по пилоту</h3>
-            <p>Условная АЗС и демонстрационные данные. Сравниваем семь дней до запуска и семь дней на пилоте.</p>
+            <h3 id="pilot-report-title">Отчёт по вашей АЗС</h3>
+            <p>Выберите два периода одинаковой длины. Введите показатели одной станции до запуска и в ходе пилота. Изменения рассчитаются в браузере.</p>
           </div>
-          <div class="azs-report-body">
-            <dl class="azs-report-setup">
-              <div>
-                <dt>Площадка</dt>
-                <dd>АЗС с магазином и кофейной зоной самообслуживания.</dd>
-              </div>
-              <div>
-                <dt>Оборудование</dt>
-                <dd>Один действующий автомат. Настроили рецепты и согласовали график профилактики.</dd>
-              </div>
-              <div>
-                <dt>Меню</dt>
-                <dd>Эспрессо, американо и капучино. Для каждого напитка закрепили рецепт и объём порции.</dd>
-              </div>
-            </dl>
-            <div>
-              <table class="azs-table azs-report-table" aria-label="Показатели условной АЗС до запуска и на пилоте">
-                <thead>
-                  <tr>
-                    <th scope="col">Показатель</th>
-                    <th scope="col">До запуска</th>
-                    <th scope="col">На пилоте</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row">Продано чашек в день, в среднем</th><td>60</td><td>72</td></tr>
-                  <tr><th scope="row">Чашек на 100 чеков магазина</th><td>10</td><td>12</td></tr>
-                  <tr><th scope="row">Прямые затраты на капучино 250 мл</th><td>48 ₽</td><td>46 ₽</td></tr>
-                  <tr><th scope="row">Простой за 7 дней</th><td>3 ч</td><td>1 ч</td></tr>
-                </tbody>
-              </table>
-              <p class="azs-report-note">В прямые затраты входят зерно, молоко, стакан и крышка. Продажи сверяем по кассе, простои — по журналу сервиса.</p>
-            </div>
-          </div>
-          <p class="azs-report-decision"><strong>Решение по примеру.</strong> Проверить меню и график профилактики ещё на двух АЗС с сопоставимой нагрузкой. Затем выбрать, какие настройки и порядок обслуживания внедрять по сети.</p>
+          <table class="azs-table azs-report-table" aria-label="Оценка пилота на вашей АЗС">
+            <thead>
+              <tr><th scope="col">Показатель</th><th scope="col">До</th><th scope="col">Пилот</th><th scope="col">Разница</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Чашек в день в среднем</th>
+                <td><input inputmode="decimal" aria-label="Чашек в день в среднем до запуска" maxlength="10"></td>
+                <td><input inputmode="decimal" aria-label="Чашек в день в среднем на пилоте" maxlength="10"></td>
+                <td><output>—</output></td>
+              </tr>
+              <tr>
+                <th scope="row">Чашек на 100 чеков</th>
+                <td><input inputmode="decimal" aria-label="Чашек на 100 чеков до запуска" maxlength="10"></td>
+                <td><input inputmode="decimal" aria-label="Чашек на 100 чеков на пилоте" maxlength="10"></td>
+                <td><output>—</output></td>
+              </tr>
+              <tr>
+                <th scope="row">Прямые затраты на капучино, ₽</th>
+                <td><input inputmode="decimal" aria-label="Прямые затраты на капучино, ₽ до запуска" maxlength="10"></td>
+                <td><input inputmode="decimal" aria-label="Прямые затраты на капучино, ₽ на пилоте" maxlength="10"></td>
+                <td><output>—</output></td>
+              </tr>
+              <tr>
+                <th scope="row">Простой, ч</th>
+                <td><input inputmode="decimal" aria-label="Простой, ч до запуска" maxlength="10"></td>
+                <td><input inputmode="decimal" aria-label="Простой, ч на пилоте" maxlength="10"></td>
+                <td><output>—</output></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="azs-report-note" role="status"></p>
+          <p class="azs-report-note">Разница равна показателю на пилоте за вычетом исходного значения. Для сравнения затрат используйте одинаковый объём напитка. Учтите зерно, молоко, стакан и крышку.</p>
         </article>
       </div>
     </section>
@@ -348,7 +346,7 @@
           <p>Укажите количество станций, регионы и какие кофемашины уже стоят на точках.</p>
         </div>
         <div class="contact-actions">
-          <a class="button button-dark" href="#pilot" data-request="pilot">Обсудить пилот</a>
+          <a class="button button-dark" href="#pilot" data-request="pilot">Заявка на пилот</a>
           <a class="button button-light" href="#service" data-request="service">Заявка в сервис</a>
         </div>
       </div>
@@ -358,30 +356,37 @@
   <footer class="site-footer">
     <div class="layout footer-inner">
       <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
-        <span class="brand-mark" aria-hidden="true">ПКС<span></span></span>
-        <span class="brand-name">ПрофКофе<span>Сервис</span></span>
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
       </a>
-      <p>Головной офис в Казани<br>Работаем по всей России</p>
-      <p class="prototype-note">Прототип</p>
+      <nav aria-label="Услуги ПКС"><a href="/#equipment">Кофемашины</a><a href="/service/">Установка и ремонт</a><a href="/coffee/">Кофе под СТМ</a></nav>
+      <div><p>Казань · Работаем по всей России</p><p class="prototype-note">Изображения иллюстративные</p></div>
     </div>
   </footer>
 
-  <dialog class="request" aria-labelledby="request-title">
+  <dialog class="request" aria-labelledby="request-title" aria-describedby="request-note">
     <form method="dialog">
-      <button class="close" type="button" aria-label="Закрыть форму">×</button>
-      <h2 id="request-title"></h2>
-      <p class="demo-note">Демонстрационная форма. Вводите тестовые данные. Они не отправляются.</p>
-      <div class="project-fields">
-        <label>Рабочая почта или телефон<input required maxlength="120" placeholder="Например, demo@example.com"></label>
-        <label>Коротко о задаче <span class="optional">необязательно</span><textarea maxlength="1000" rows="3" placeholder="Например, сколько АЗС в сети, в каких регионах и какая помощь нужна"></textarea></label>
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <h2 id="request-title">Подготовить заявку</h2>
+      <p id="request-note">Составьте текст и сохраните его. Отправка в ПКС пока недоступна.</p>
+      <label>Задача<select name="topic">
+        <option value="equipment">Подобрать кофемашину</option>
+        <option value="service">Установка или ремонт</option>
+        <option value="maintenance">Обслуживание парка</option>
+        <option value="coffee">Кофе под своей маркой</option>
+        <option value="pilot">Пилот для сети АЗС</option>
+        <option value="project">Другой проект</option>
+      </select></label>
+      <div id="request-fields"></div>
+      <button class="button button-dark" type="submit">Составить заявку <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></button>
+      <div class="draft" hidden>
+        <label>Текст заявки<textarea rows="6" readonly></textarea></label>
+        <div class="contact-actions">
+          <button type="button" class="button button-dark copy">Скопировать</button>
+          <a class="button button-light download" download="pks.txt">Скачать текст</a>
+        </div>
+        <p role="status" class="form-result"></p>
       </div>
-      <div class="service-fields" hidden>
-        <label>Город<input required maxlength="120" placeholder="Например, Казань"></label>
-        <label>Телефон<input required type="tel" inputmode="tel" maxlength="32" placeholder="+7 900 000-00-00"></label>
-        <label>Какая работа нужна?<textarea required maxlength="1000" minlength="2" rows="3" placeholder="Например, установить машину или устранить неисправность"></textarea></label>
-      </div>
-      <button class="button button-dark demo-submit" type="submit">Проверить заявку</button>
-      <p class="form-result" role="status"></p>
     </form>
   </dialog>
 </body>
