@@ -119,6 +119,14 @@ function showJob() {
   place.value = city || "";
   place.placeholder = "Например, Казань";
   addField("city", "Город или регион", place);
+  if (topic.value === "equipment") {
+    const model = document.createElement("select");
+    model.add(new Option("Помогите выбрать", ""));
+    for (const name of ["F2 Plus", "M12 Plus"]) {
+      model.add(new Option("Dr.Coffee PROXIMA " + name, name));
+    }
+    addField("model", "Модель кофемашины", model, false);
+  }
   if (job.options) {
     const select = document.createElement("select");
     job.options.forEach(text => select.add(new Option(text)));
@@ -143,7 +151,10 @@ for (const link of document.querySelectorAll("[data-request]")) {
     event.preventDefault();
     topic.value = link.dataset.request;
     showJob();
-    if (link.dataset.model) form.elements.terms.value = link.dataset.model;
+    if (link.dataset.model) {
+      const selection = form.elements.model || form.elements.terms;
+      selection.value = link.dataset.model;
+    }
     dialog.showModal();
     dialog.scrollTop = 0;
   });
@@ -170,7 +181,7 @@ form.addEventListener("submit", event => {
       field.reportValidity();
       return;
     }
-    if (value) lines.push(field.dataset.label + ": " + value);
+    if (value) lines.push(field.dataset.label + ": " + (field.name === "model" ? "Dr.Coffee PROXIMA " : "") + value);
   }
   output.value = lines.join("\n");
   const body = encodeURIComponent(output.value);
