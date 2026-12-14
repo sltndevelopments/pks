@@ -66,7 +66,7 @@ a:hover .arrow, button:hover .arrow { transform: translateX(4px); }
 .brand { gap: 14px; text-decoration: none; color: var(--paper); }
 .brand img { width: 92px; }
 .brand span { padding-left: 13px; border-left: 4px double var(--apricot); font-size: .86rem; font-weight: 600; letter-spacing: -.035em; line-height: 1.1; }
-.navigation { gap: clamp(18px, 2.5vw, 42px); font-size: .93rem; font-weight: 500; }
+.navigation { gap: clamp(16px, 2vw, 36px); font-size: .93rem; font-weight: 500; }
 .navigation a { text-decoration: none; padding-block: .8rem; }
 .navigation a:hover, .navigation a[aria-current], .site-footer nav a:hover { color: var(--apricot); }
 .hotline { gap: .65rem; min-height: 45px; font-size: .89rem; padding: .65rem 1.2rem; font-weight: 500; }
@@ -169,7 +169,7 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 1100px) {
   .layout { width: 92%; }
-  .navigation { font-size: .84rem; gap: 1.2rem; }
+  .navigation { font-size: .83rem; gap: 1rem; }
   .offers a:not(:last-child) { padding-right: 1.6vw; }
   .offers a + a { padding-left: 1.6vw; }
   .offers .arrow { width: 18px; margin: 0; }

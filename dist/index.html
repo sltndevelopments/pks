@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://pks.tatar/">
   <meta property="og:image" content="https://pks.tatar/assets/pks-automatic.webp">
   <meta property="og:image:alt" content="Автоматическая кофемашина с сенсорным меню на АЗС">
-  <link rel="stylesheet" href="./style.css?v=automatic1">
+  <link rel="stylesheet" href="./style.css?v=telemetry1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -77,7 +77,7 @@
     ]
   }
   </script>
-  <script src="./site.js?v=espresso1" defer></script>
+  <script src="./site.js?v=telemetry1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -91,7 +91,8 @@
         <a href="/#services">Услуги</a>
         <a href="/azs/">Для АЗС</a>
         <a href="/horeca/">Для HoReCa</a>
-        <a href="/#case">Проект с «Татнефтью»</a>
+        <a href="/telemetry/">Телеметрия</a>
+        <a href="/#case">«Татнефть»</a>
         <a href="/#answers">Вопросы</a>
       </nav>
       <a class="button hotline" href="/service/#breakdown" data-request="service"><svg class="icon wrench" aria-hidden="true"><use href="/assets/linework.svg#wrench"/></svg> Заявка в сервис</a>
@@ -131,6 +132,7 @@
       <div>
         <h2 id="equipment-title">Как получить кофемашину</h2>
         <p>Гость или сотрудник выбирает напиток на экране. Автомат сам мелет зерно и готовит кофе. Модель подберём под ваше меню, место на стойке и число заказов в час пик.</p>
+        <a class="text-link" href="/telemetry/#comparison">Сравнить Dr.Coffee F2 и M12</a>
         <div class="questions">
           <details name="terms" open><summary>Купить</summary><p>Машина переходит в вашу собственность. Установку, настройку и дальнейший сервис можно заказать у ПКС.</p></details>
           <details name="terms"><summary>Взять в аренду</summary><p>Вы платите за пользование машиной. До установки согласуем срок, размер платежей и перечень работ, которые входят в аренду.</p></details>
@@ -170,6 +172,7 @@
         </details>
         <details><summary>В какие регионы выезжают инженеры?</summary><p>ПКС работает по всей России. Условия и срок выезда уточняем по адресу точки и модели машины.</p></details>
         <details><summary>Что нужно для запуска кофе под своей маркой?</summary><p>Расскажите, какие напитки готовите, какой вкус вам нравится и сколько кофе нужно. Если объём неизвестен, укажите число точек. Перед выпуском партии согласуем образец, фасовку и макет упаковки. <a href="/coffee/">Этапы запуска СТМ</a></p></details>
+        <details><summary>Как узнать, сколько кофе приготовил каждый автомат?</summary><p>На совместимых машинах телеметрия передаёт счётчики напитков и сообщения об ошибках. Выдачу за смену можно сопоставить с продажами на кассе. <a href="/telemetry/">Проверить модель и сверить данные</a></p></details>
         <details><summary>Можно начать с нескольких АЗС?</summary><p>Да. Выберем станции с разной нагрузкой и сравним продажи, затраты на чашку и простои до и после запуска. <a href="/azs/#pilot-report">Как оценить результат</a></p></details>
       </div>
     </section>
@@ -208,6 +211,7 @@
         <option value="service">Установка или ремонт</option>
         <option value="maintenance">Обслуживание парка</option>
         <option value="coffee">Кофе под своей маркой</option>
+        <option value="telemetry">Телеметрия кофемашин</option>
         <option value="pilot">Пилот для сети АЗС</option>
         <option value="project">Другой проект</option>
       </select></label>

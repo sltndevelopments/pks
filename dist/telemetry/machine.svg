@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 336" fill="none">
+  <defs>
+    <linearGradient id="steel" x2="1" y2=".2">
+      <stop stop-color="#8b6863"/><stop offset=".08" stop-color="#ffdfc3"/><stop offset=".28" stop-color="#906f67"/><stop offset=".64" stop-color="#513a3a"/><stop offset=".95" stop-color="#d5aa8d"/><stop offset="1" stop-color="#6d4741"/>
+    </linearGradient>
+    <linearGradient id="glow" x2="0" y2="1">
+      <stop stop-color="#ffa361" stop-opacity=".76"/><stop offset="1" stop-color="#82331b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cup" x2="1" y2="0">
+      <stop stop-color="#d09c7e"/><stop offset=".3" stop-color="#ffeed8"/><stop offset="1" stop-color="#b78068"/>
+    </linearGradient>
+    <pattern id="beans" width="21" height="14" patternUnits="userSpaceOnUse">
+      <ellipse cx="5" cy="5" rx="5" ry="3.4" transform="rotate(36 5 5)" fill="#86553f"/>
+      <ellipse cx="15" cy="8" rx="4" ry="5" transform="rotate(45 15 8)" fill="#563323"/>
+    </pattern>
+    <g id="drink">
+      <rect width="31" height="33" rx="4" fill="#38242b" stroke="#73514b"/>
+      <path d="M9 10h13l-2 14h-9z" fill="#dfbb9f"/>
+      <ellipse cx="15.5" cy="10" rx="6.5" ry="2" fill="#834628" stroke="#ffe0bd"/>
+    </g>
+  </defs>
+  <ellipse cx="93" cy="318" rx="91" ry="11" fill="#11070e"/>
+  <path d="M28 297v19h18v-19m84 0v19h18v-19" fill="#584145"/>
+  <rect x="34" y="14" width="108" height="40" rx="4" fill="url(#beans)" stroke="#b39080"/>
+  <path d="M88 14v28M33 19h110" stroke="#cea482"/>
+  <rect x="15" y="43" width="146" height="266" rx="6" fill="url(#steel)" stroke="#bd846a"/>
+  <rect x="24" y="50" width="128" height="125" rx="5" fill="#130d14"/>
+  <rect x="31" y="59" width="114" height="102" rx="5" fill="#211822" stroke="#624750"/>
+  <path d="M38 70h19m4 0h8" stroke="#f8ad72" stroke-width="2"/>
+  <use href="#drink" x="37" y="80"/><use href="#drink" x="73" y="80"/><use href="#drink" x="109" y="80"/>
+  <use href="#drink" x="37" y="119"/><use href="#drink" x="73" y="119"/><use href="#drink" x="109" y="119"/>
+  <path d="M24 185h128v103H24z" fill="#21141a"/>
+  <path d="M37 185h102l14 103H23z" fill="url(#glow)"/>
+  <path d="M62 183h52v21l-7 5H69l-7-5z" fill="#211820" stroke="#9f745b"/>
+  <path d="M88 209v29" stroke="#ffa45e" stroke-width="2.5"/>
+  <path d="M63 236h50l-7 49H70z" fill="url(#cup)"/>
+  <ellipse cx="88" cy="236" rx="25" ry="3" fill="#9a471e" stroke="#ffe6ca" stroke-width="3"/>
+  <path d="M16 289h144v16H16z" fill="#34282b"/>
+  <path d="M16 289h144" stroke="#ffc594" stroke-width="2"/>
+  <g stroke="#ffa465" stroke-width="1.5"><path d="M130 70h50l14-14m-42 124h42m-79 78h64l15 15"/>
+    <circle cx="129" cy="70" r="4" fill="#ffa465"/><circle cx="152" cy="180" r="4" fill="#ffa465"/><circle cx="114" cy="258" r="4" fill="#ffa465"/>
+  </g>
+</svg>

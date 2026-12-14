@@ -64,6 +64,13 @@ const jobs = {
     hint: "Желаемый вкус, фасовка и объём партии или число точек",
     extra: "Макет упаковки",
   },
+  telemetry: {
+    options: ["Уточню модель", "F2 Plus", "M12 Plus", "Несколько моделей", "Другая модель"],
+    optionLabel: "Модель кофемашины",
+    label: "Парк машин и задача",
+    hint: "Сколько автоматов, какие модели и что хотите отслеживать",
+    extra: "Версия ПО и платёжный терминал",
+  },
   pilot: {
     label: "Площадки и цель пилота",
     hint: "Число станций, модели машин, что хотите проверить",
@@ -115,7 +122,7 @@ function showJob() {
   if (job.options) {
     const select = document.createElement("select");
     job.options.forEach(text => select.add(new Option(text)));
-    addField("terms", "Условия", select);
+    addField("terms", job.optionLabel || "Условия", select);
   }
   const description = document.createElement("textarea");
   description.rows = 3;
@@ -136,6 +143,7 @@ for (const link of document.querySelectorAll("[data-request]")) {
     event.preventDefault();
     topic.value = link.dataset.request;
     showJob();
+    if (link.dataset.model) form.elements.terms.value = link.dataset.model;
     dialog.showModal();
     dialog.scrollTop = 0;
   });

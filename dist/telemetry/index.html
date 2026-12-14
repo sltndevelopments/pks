@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Телеметрия кофемашин для АЗС и HoReCa | ПКС</title>
+  <meta name="description" content="Возможности телеметрии для Dr.Coffee F2 Plus и M12 Plus. Контроль ошибок, сверка выдачи напитков с кассой и проверка подключения на одной точке.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#190f15">
+  <link rel="canonical" href="https://pks.tatar/telemetry/">
+  <link rel="icon" type="image/png" href="/assets/icon.png">
+  <link rel="stylesheet" href="/style.css?v=telemetry1">
+  <link rel="stylesheet" href="/details.css?v=espresso1">
+  <script src="/site.js?v=telemetry1" defer></script>
+  <link rel="stylesheet" href="/telemetry/telemetry.css">
+  <script src="/telemetry/shift.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="masthead" id="top">
+    <header class="layout header">
+      <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
+      </a>
+      <nav class="navigation" id="nav" aria-label="Основное меню">
+        <a href="/#services">Услуги</a>
+        <a href="/azs/">Для АЗС</a>
+        <a href="/horeca/">Для HoReCa</a>
+        <a href="/telemetry/" aria-current="page">Телеметрия</a>
+        <a href="/#case">«Татнефть»</a>
+        <a href="/#answers">Вопросы</a>
+      </nav>
+      <a class="button hotline" href="/service/#breakdown" data-request="service"><svg class="icon wrench" aria-hidden="true"><use href="/assets/linework.svg#wrench"/></svg> Заявка в сервис</a>
+      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Основное меню"><span></span><span></span></button>
+    </header>
+  </div>
+
+  <main id="main">
+    <section class="intro detail-hero" aria-labelledby="page-title">
+      <div class="layout detail-hero-layout">
+        <div>
+          <h1 id="page-title">Телеметрия <em>кофемашин</em></h1>
+          <p>Управляющий видит, сколько напитков приготовил каждый автомат и на какой точке возникла ошибка. Начните с одной машины, чтобы проверить, какие данные она передаёт.</p>
+          <div class="detail-actions">
+            <a class="button button-accent" href="#models">Совместимость моделей</a>
+            <a class="button header-button" href="#reconcile">Сверить с кассой</a>
+          </div>
+        </div>
+        <div class="signals">
+          <img src="/telemetry/machine.svg" alt="" width="198" height="336">
+          <div>
+            <h2>Примеры сигналов</h2>
+            <details name="event" open>
+              <summary>Напиток выдан</summary>
+              <p>Счётчик вырос на одну порцию. В конце смены сравните число приготовленных напитков с продажами по кассе.</p>
+            </details>
+            <details name="event">
+              <summary>Ошибка машины</summary>
+              <p>Уточните у смены, может ли автомат готовить кофе. Передайте в сервис адрес, модель, время и код ошибки.</p>
+            </details>
+            <details name="event">
+              <summary>Нет связи</summary>
+              <p>Проверьте, когда в последний раз поступили данные. Уточните у смены, работает ли автомат. При сбое связи он может продолжать выдачу.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" class="layout section" aria-labelledby="models-title">
+      <div class="section-heading">
+        <h2 id="models-title">Подойдёт ли ваша кофемашина?</h2>
+        <p>Для подключения важны точная модификация, версия ПО и платёжный терминал. Список доступных сигналов зависит от конкретного автомата.</p>
+      </div>
+      <div class="models">
+        <article>
+          <h3>Dr.Coffee F2 Plus</h3>
+          <p>Т‑Метр указывает серию F2 в списке поддерживаемых. Для PROXIMA F2 Plus уточним совместимость прошивки и модуля связи.</p>
+          <a class="text-link" href="#contact" data-request="telemetry" data-model="F2 Plus">Подготовить заявку по F2 Plus</a>
+        </article>
+        <article>
+          <h3>Dr.Coffee M12 Plus</h3>
+          <p>«Телеметрон» описывает передачу ошибок с M12. Для PROXIMA M12 Plus нужна отдельная проверка. Описанный USB‑комплект несовместим с терминалом Vendista.</p>
+          <a class="text-link" href="#contact" data-request="telemetry" data-model="M12 Plus">Подготовить заявку по M12 Plus</a>
+        </article>
+      </div>
+      <p class="references">Документация поставщиков — <a href="https://tmetr.ru/coffee-machines/drcoffee">модели Т‑Метр</a> и <a href="https://telemetron.atlassian.net/wiki/spaces/TTS/pages/5518950402/Dr.Coffee%2BUSB">комплект «Телеметрон» для Dr.Coffee</a>.</p>
+      <details class="compare" id="comparison">
+        <summary>Чем отличаются серии F2 и M12 по нагрузке и размерам?</summary>
+        <table>
+          <thead><tr><th scope="col">Серия Dr.Coffee</th><th scope="col"><a href="https://www.drcoffee.com/specifications/f2.html">F2</a></th><th scope="col"><a href="https://www.drcoffee.com/specifications/m12.html">M12</a></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Рекомендация производителя, чашек в день</th><td>300</td><td>100</td></tr>
+            <tr><th scope="row">Высота машины, см</th><td>83</td><td>58</td></tr>
+            <tr><th scope="row">Молочные напитки одним нажатием</th><td>Да</td><td>Да</td></tr>
+          </tbody>
+        </table>
+        <p class="references">Показатели для серий в каталоге Dr.Coffee. При подборе конкретной версии учитываем пиковую нагрузку, состав меню, место для холодильника и доступ для обслуживания.</p>
+      </details>
+    </section>
+
+    <section class="detail-band section" id="reconcile" aria-labelledby="check-title">
+      <div class="layout detail-cost">
+        <div>
+          <h2 id="check-title">Совпадает ли выдача с продажами?</h2>
+          <p>Сравните выдачу и продажи за одну смену. На кассе считайте напитки по позициям, включая кофе в составе комбо. В одном чеке может быть несколько напитков.</p>
+          <p class="detail-small">Отдельно укажите тестовые и бесплатные порции, если они вошли в счётчик машины и не учтены среди продаж. Если таких порций нет, введите ноль.</p>
+        </div>
+        <div class="costs" id="shift">
+          <label>Приготовлено за смену<input inputmode="numeric" maxlength="8" autocomplete="off" id="made"></label>
+          <label>Продано по кассе<input inputmode="numeric" maxlength="8" autocomplete="off" id="sold"></label>
+          <label>Тестовые и бесплатные порции<input inputmode="numeric" maxlength="8" autocomplete="off" id="other"></label>
+          <p>Разница в порциях <output for="made sold other" aria-label="Разница в порциях">—</output></p>
+          <div role="status" id="explanation">Разница равна числу приготовленных порций за вычетом проданных, тестовых и бесплатных.</div>
+          <button type="button" id="clear">Очистить расчёт</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section layout" id="pilot" aria-labelledby="pilot-title">
+      <h2 id="pilot-title" class="detail-section-title">Пилот на одной точке</h2>
+      <ol class="detail-steps">
+        <li><h3>Проверка оборудования</h3><p>Сверим маркировку машины и версию ПО. Уточним способ оплаты и доступность связи на точке. Если модуль подходит, согласуем пробное подключение.</p></li>
+        <li><h3>Тестовая смена</h3><p>Проверим, как учитываются напитки и какие предупреждения приходят. Сверим время событий с журналом смены и данными кассы.</p></li>
+        <li><h3>Решение для сети</h3><p>Определим, какие события видит управляющий, когда смене обращаться в сервис и какие модели нужно проверить отдельно.</p></li>
+      </ol>
+      <a class="text-link" href="/azs/#pilot-report">Сравнить показатели АЗС до и после запуска <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></a>
+    </section>
+
+    <section class="contact-band" id="contact" aria-labelledby="contact-title">
+      <div class="layout contact-inner">
+        <div>
+          <h2 id="contact-title">Подготовьте заявку на проверку</h2>
+          <p>Укажите модели и количество машин. Если знаете версию ПО и тип терминала, добавьте их в заявку.</p>
+        </div>
+        <a class="button button-dark" href="#models" data-request="telemetry">Составить заявку</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout footer-inner">
+      <a class="brand" href="/" aria-label="ПрофКофеСервис, главная">
+        <img src="/assets/wordmark.svg" width="94" height="33" alt="ПКС">
+        <span>ПрофКофе<br>Сервис</span>
+      </a>
+      <nav aria-label="Услуги ПКС"><a href="/#equipment">Кофемашины</a><a href="/service/">Установка и ремонт</a><a href="/coffee/">Кофе под СТМ</a></nav>
+      <div><p>Казань · Работаем по всей России</p><p class="prototype-note">Изображения иллюстративные</p></div>
+    </div>
+  </footer>
+
+  <dialog class="request" aria-labelledby="request-title" aria-describedby="request-note">
+    <form method="dialog">
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <h2 id="request-title">Подготовить заявку</h2>
+      <p id="request-note">Составьте текст и сохраните его. Отправка в ПКС пока недоступна.</p>
+      <label>Задача<select name="topic">
+        <option value="equipment">Подобрать кофемашину</option>
+        <option value="service">Установка или ремонт</option>
+        <option value="maintenance">Обслуживание парка</option>
+        <option value="coffee">Кофе под своей маркой</option>
+        <option value="telemetry">Телеметрия кофемашин</option>
+        <option value="pilot">Пилот для сети АЗС</option>
+        <option value="project">Другой проект</option>
+      </select></label>
+      <div id="request-fields"></div>
+      <button class="button button-dark" type="submit">Составить заявку <svg class="icon arrow" aria-hidden="true"><use href="/assets/linework.svg#arrow"/></svg></button>
+      <div class="draft" hidden>
+        <label>Текст заявки<textarea rows="6" readonly></textarea></label>
+        <div class="contact-actions">
+          <button type="button" class="button button-dark copy">Скопировать</button>
+          <a class="button button-light download" download="pks.txt">Скачать текст</a>
+        </div>
+        <p role="status" class="form-result"></p>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

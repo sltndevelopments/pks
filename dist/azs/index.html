@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://pks.tatar/azs/">
   <meta property="og:image" content="https://pks.tatar/assets/station.webp">
   <meta property="og:image:alt" content="Иллюстрация АЗС с магазином и кофейной зоной">
-  <link rel="stylesheet" href="/style.css?v=espresso1">
+  <link rel="stylesheet" href="/style.css?v=telemetry1">
   <link rel="stylesheet" href="./azs.css?v=espresso2">
   <script type="application/ld+json">
   {
@@ -49,7 +49,7 @@
     ]
   }
   </script>
-  <script src="/site.js?v=espresso1" defer></script>
+  <script src="/site.js?v=telemetry1" defer></script>
   <script src="./food-catalog.js" defer></script>
   <script src="/costs.js?v=espresso1" defer></script>
 </head>
@@ -65,7 +65,8 @@
         <a href="/#services">Услуги</a>
         <a href="/azs/" aria-current="page">Для АЗС</a>
         <a href="/horeca/">Для HoReCa</a>
-        <a href="/#case">Проект с «Татнефтью»</a>
+        <a href="/telemetry/">Телеметрия</a>
+        <a href="/#case">«Татнефть»</a>
         <a href="/#answers">Вопросы</a>
       </nav>
       <a class="button hotline" href="/service/#breakdown" data-request="service"><svg class="icon wrench" aria-hidden="true"><use href="/assets/linework.svg#wrench"/></svg> Заявка в сервис</a>
@@ -116,7 +117,7 @@
         <article class="card" id="service">
           <div class="card-content">
             <h3>Установка и сервис</h3>
-            <p>Подключаем и настраиваем новые кофемашины, обслуживаем и ремонтируем действующие. Согласуем график профилактики и порядок обращения в сервис по каждой площадке.</p>
+            <p>Подключаем и настраиваем новые кофемашины, обслуживаем и ремонтируем действующие. Согласуем график профилактики. Для действующего парка <a href="/telemetry/">проверим возможность подключения телеметрии</a>.</p>
             <a class="text-link" href="/service/">Как работает сервис</a>
           </div>
         </article>
@@ -276,7 +277,8 @@
         <div class="azs-pilot-measures">
           <div>
             <h3>Что измеряем</h3>
-            <p>Используем отчёты кассы и данные по выездам. Если кофемашины поддерживают телеметрию, проверяем, можно ли получать счётчики напитков и сигналы об ошибках.</p>
+            <p>Используем отчёты кассы и данные по выездам. На совместимых автоматах сверяем число приготовленных напитков с продажами и проверяем, какие ошибки видны удалённо.</p>
+            <a class="text-link" href="/telemetry/#reconcile">Сверить выдачу с кассой</a>
           </div>
           <dl>
             <div>
@@ -374,6 +376,7 @@
         <option value="service">Установка или ремонт</option>
         <option value="maintenance">Обслуживание парка</option>
         <option value="coffee">Кофе под своей маркой</option>
+        <option value="telemetry">Телеметрия кофемашин</option>
         <option value="pilot">Пилот для сети АЗС</option>
         <option value="project">Другой проект</option>
       </select></label>
