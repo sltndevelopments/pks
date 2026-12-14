@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Телеметрия кофемашин для АЗС и HoReCa | ПКС</title>
-  <meta name="description" content="Как следить за Dr.Coffee PROXIMA F2 Plus и M12 Plus. Счётчики порций, удалённый кабинет, уведомления, отчёты и сверка выдачи с кассой.">
+  <meta name="description" content="Как следить за Dr.Coffee PROXIMA F2 Plus и M12 Plus. Интерактивный пример личного кабинета, выдача напитков, ошибки, связь и сверка с кассой.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#190f15">
   <link rel="canonical" href="https://pks.tatar/telemetry/">
@@ -14,6 +14,8 @@
   <script src="/site.js?v=models1" defer></script>
   <link rel="stylesheet" href="/telemetry/telemetry.css?v=monitoring1">
   <script src="/telemetry/shift.js" defer></script>
+  <link rel="stylesheet" href="/telemetry/demo.css">
+  <script src="/telemetry/demo.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -42,7 +44,7 @@
           <h1 id="page-title">Телеметрия <em>кофемашин</em></h1>
           <p>Смотрите счётчик порций на экране Dr.Coffee F2 Plus и M12 Plus. Если машина совместима с удалённым мониторингом, управляющий сможет проверить выдачу и ошибки по каждой точке из личного кабинета.</p>
           <div class="detail-actions">
-            <a class="button button-accent" href="#monitoring">Как следить за машинами</a>
+            <a class="button button-accent" href="#demo">Открыть пример кабинета</a>
             <a class="button header-button" href="#models">Совместимость моделей</a>
           </div>
         </div>
@@ -67,6 +69,80 @@
       </div>
     </section>
 
+    <section class="layout section" id="demo" aria-labelledby="demo-title">
+      <div class="section-heading demo-heading">
+        <h2 id="demo-title">Пример личного кабинета</h2>
+        <p>Выберите кофемашину, чтобы посмотреть выдачу напитков, ошибки и время последней связи.</p>
+      </div>
+      <div class="demo-dashboard" hidden>
+        <header>
+          <strong>Мониторинг кофемашин</strong>
+          <p>Учебные данные <span aria-hidden="true">·</span> Смена 08:00–16:00 <span aria-hidden="true">·</span> Данные на 12:05</p>
+        </header>
+
+        <div class="demo-workspace">
+          <div class="demo-machine-list">
+            <h3 id="demo-machines-title">Кофемашины</h3>
+            <div role="group" aria-labelledby="demo-machines-title">
+              <button type="button" aria-pressed="true" data-machine="north">
+                <strong>АЗС «Северная»</strong>
+                <small>F2 Plus</small>
+                <span class="demo-status" data-state="ok">В работе</span>
+              </button>
+              <button type="button" aria-pressed="false" data-machine="center">
+                <strong>Кафе «Центр»</strong>
+                <small>M12 Plus</small>
+                <span class="demo-status" data-state="error">Ошибка</span>
+              </button>
+              <button type="button" aria-pressed="false" data-machine="east">
+                <strong>АЗС «Восточная»</strong>
+                <small>F2 Plus</small>
+                <span class="demo-status" data-state="offline">Нет связи</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="demo-machine-detail" aria-labelledby="demo-machine-title">
+            <div class="demo-detail-heading">
+              <h3 id="demo-machine-title"></h3>
+              <span data-value="model"></span>
+            </div>
+            <p class="demo-announcement" role="status"></p>
+            <dl class="demo-metrics">
+              <div>
+                <dt>Выдача за смену</dt>
+                <dd data-value="total"></dd>
+                <small data-value="coverage"></small>
+              </div>
+              <div>
+                <dt>Активные ошибки</dt>
+                <dd data-value="errors"></dd>
+                <small data-value="errorNote"></small>
+              </div>
+              <div>
+                <dt>Последняя связь</dt>
+                <dd data-value="contact"></dd>
+                <small class="demo-status" data-value="connection"></small>
+              </div>
+            </dl>
+
+            <div class="demo-activity">
+              <div>
+                <h4>Выдача по напиткам</h4>
+                <ul class="demo-drinks"></ul>
+              </div>
+              <div>
+                <h4>Последние события</h4>
+                <ol class="demo-events"></ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <noscript><p>Для переключения кофемашин в примере включите JavaScript.</p></noscript>
+      <a class="text-link demo-next" href="#models">Проверить совместимость F2 Plus и M12 Plus</a>
+    </section>
+
     <section class="layout section monitoring" id="monitoring" aria-labelledby="monitoring-title">
       <div class="section-heading">
         <h2 id="monitoring-title">Как следить за кофемашинами</h2>
@@ -81,7 +157,7 @@
         <article>
           <h3>В личном кабинете</h3>
           <p>После подключения совместимой машины откройте карточку точки. Проверьте число порций, активные ошибки и время последней связи. По отчёту за период можно сравнить точки и спланировать обслуживание.</p>
-          <a class="text-link" href="#models">Посмотреть варианты подключения</a>
+          <a class="text-link" href="#demo">Посмотреть пример кабинета</a>
         </article>
         <article>
           <h3>По уведомлениям</h3>
