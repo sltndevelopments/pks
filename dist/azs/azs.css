@@ -129,29 +129,6 @@
 .azs-formats { border-top: 1px solid var(--line); }
 .azs-formats .card p { margin-bottom: 0; }
 
-.azs-case-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-  gap: clamp(1.5rem, 7vw, 6.5rem);
-  align-items: center;
-}
-
-.azs-case-scope {
-  margin: 0;
-  border-top: 1px solid #e8c7b555;
-}
-
-.azs-case-scope div {
-  display: grid;
-  grid-template-columns: minmax(8.1rem, .75fr) minmax(0, 1.25fr);
-  gap: .3rem 1rem;
-  padding-block: 1rem;
-  border-bottom: 1px solid #e8c7b555;
-}
-
-.azs-case-scope dt { color: var(--apricot); font-weight: 650; }
-.azs-case-scope dd { margin: 0; color: #f2ded5; }
-
 .azs-food-status { margin-bottom: 1rem; color: var(--muted); }
 .azs-food-catalog { display: grid; gap: .5rem; }
 
@@ -289,7 +266,7 @@
 .azs-report-note { margin-top: 1rem; font-size: .9rem; color: var(--muted); }
 .azs-report-note:empty { display: none; }
 
-#coffee-zone, #equipment-options, #formats, #food, #tatneft, #pilot, #pilot-report { scroll-margin-top: 1rem; }
+#coffee-zone, #equipment-options, #formats, #food, #pilot, #pilot-report { scroll-margin-top: 1rem; }
 
 @media (max-width: 665px) {
   .azs-scroll-hint { display: block; font-size: .875rem; }
@@ -300,7 +277,6 @@
 @media (max-width: 880px) {
   .azs-hero-grid { gap: 1.35rem; }
   .azs-hero h1 { font-size: clamp(2.7rem, 5.6vw, 4rem); }
-  .azs-case-scope div { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 780px) {
@@ -310,7 +286,7 @@
 
 @media (max-width: 640px) {
   .subnav { justify-content: start; gap: 0 1rem; }
-  .azs-case-grid, .azs-network-standard, .azs-pilot-steps,
+  .azs-network-standard, .azs-pilot-steps,
   .azs-pilot-measures, .azs-pilot-measures dl div { grid-template-columns: 1fr; }
   .azs-hero h1 { font-size: clamp(1.85rem, 9.35vw, 3.5rem); }
   .azs-hero-content p { margin-top: .9rem; }

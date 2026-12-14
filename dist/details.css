@@ -1,5 +1,5 @@
 .detail-hero { padding-block: clamp(38px, 5vw, 82px); }
-.detail-hero-layout, .detail-case, .detail-cost {
+.detail-hero-layout, .detail-cost {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 1.8rem clamp(1.8rem, 5vw, 5rem);
@@ -28,9 +28,6 @@
 .detail-steps li:last-child { padding-bottom: 0; }
 .detail-steps li::before { content: counter(step, decimal-leading-zero); color: var(--mauve); font-size: 1.25rem; font-weight: 550; font-variant-numeric: tabular-nums; }
 .detail-steps p { color: var(--muted); max-width: 40rem; }
-.detail-case-note h3 { color: var(--apricot); }
-.detail-case-note ul { list-style: none; margin: 1.3rem 0 0; padding: 0; color: #f2ded5; }
-.detail-case-note li { padding-block: 1rem; border-top: 1px solid #ffffff4d; }
 .detail-horeca-formats { margin-top: clamp(2rem, 4vw, 4rem); }
 .detail-horeca-formats p { margin-bottom: 0; }
 .detail-cost { align-items: start; }
@@ -38,7 +35,7 @@
 .detail-small { font-size: .9rem; }
 
 @media (max-width: 780px) {
-  .detail-hero-layout, .detail-case, .detail-cost { grid-template-columns: 1fr; }
+  .detail-hero-layout, .detail-cost { grid-template-columns: 1fr; }
   .detail-hero h1 { font-size: clamp(2rem, 9.3vw, 3.6rem); }
   .detail-steps li { grid-template-columns: auto 1fr; gap: .8rem 1.2rem; }
   .detail-steps p { grid-column: 2; }
